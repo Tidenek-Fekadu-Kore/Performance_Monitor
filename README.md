@@ -94,14 +94,14 @@ These steps are performed outside the monitored interval. The identical procedur
 
 ## Reproducing the paper
 
-| Paper item | Script / file |
+| Paper item | file |
 |---|---|
-| Table 4 (before/after query reformulation) | `[path]` |
-| Table 5 (median ECC and ECC/ET per family) | `[path]` |
-| Table 6 (power categories) | `[path]` |
-| Table 7 (correlations) | `[path]` |
-| Tables 9-10 (RAPL validation) | `[path]` |
-| Figures | `[path]` |
+| Table 4 (before/after query reformulation) | `[-]` |
+| Table 5 (median ECC and ECC/ET per family) | `[-]` |
+| Table 6 (power categories) | `[-]` |
+| Table 7 (correlations) | `[-]` |
+| Tables 9-10 (RAPL validation) | `[-]` |
+
 
 ## Limitations
 
