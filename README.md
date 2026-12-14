@@ -45,7 +45,8 @@ It extends our earlier PostgreSQL JSONB framework (Kore et al., IDEAS 2025). The
 | numpy | 2.1.2 |
 | psycopg2 | 2.9.10 |
 | PyMongo | 4.15.4 |
-| pandas, seaborn, scipy | [add versions] |
+| pandas | 2.2.3 |
+| seaborn| [0.13.2] |
 | PostgreSQL | 17.0 |
 | MongoDB | 8.2.1 |
 
