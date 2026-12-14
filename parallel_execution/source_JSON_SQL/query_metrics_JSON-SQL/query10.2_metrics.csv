@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'applicationID' AS applicationID,    
+       SUM((data ->> 'applicationID')::float) AS sumOfapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",2025-01-28 10:59:32,5.00,10657.33,2025-01-28 10:59:32.077574,2025-01-28 10:59:32.749423,0.67,1.51,2.62,Query

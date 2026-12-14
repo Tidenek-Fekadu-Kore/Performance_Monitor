@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query1:Get alldata_node_timestamputc                                             values 
+--pgAdmin ,Total rows: 
+SELECT data_node_timestamputc                                                              
+FROM public.relational_json_table_montoldre",2025-11-03 11:30:28,21.36,12664.09,2025-11-03 11:30:27.304072,2025-11-03 11:30:28.248868,0.94,9.08,4.38,Query

@@ -1,0 +1,5 @@
+query,duration_s,rapl_j,ecc_j,ratio_ecc_over_rapl,n_power_samples
+{'name': 'Query5_groupby_data_node_times,7.066974,30.457030082622097,84.95,2.789175430747925,61
+{'name': 'Query3_2_distinct_data_node_ti,13.42666,21.280812712151203,126.76,5.956539428948636,102
+{'name': 'Query7_1_avg_data_node_battery,32.857005,-46.2653576503925,284.91,,237
+"{'name': 'Query1_all_timestamps', 'colle",30.472073,735.4944849548515,337.97,0.4595139826517481,268

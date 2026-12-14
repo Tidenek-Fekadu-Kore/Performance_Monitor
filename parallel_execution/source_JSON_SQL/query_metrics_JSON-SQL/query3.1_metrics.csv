@@ -1,0 +1,3 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT DISTINCT data ->> 'data-CNSSRFConfigMM3Hash32' 
+FROM connecsens.json_montoldre_row",2025-01-24 16:34:17,2.57,9718.82,2025-01-24 16:34:16.205671,2025-01-24 16:34:17.463051,1.26,1.45,4.48,Query

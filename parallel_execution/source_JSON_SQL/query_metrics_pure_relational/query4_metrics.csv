@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query4: Retrieve all distinct rows from montoldre_row
+--pgAdmin ,
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre",2025-08-06 15:18:04,21.76,12309.54,2025-08-06 15:17:44.091149,2025-08-06 15:18:04.120572,20.03,196.12,90.29,Query

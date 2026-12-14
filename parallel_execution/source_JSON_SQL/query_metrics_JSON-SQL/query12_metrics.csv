@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'data-temperature' AS temperature, 
+       MIN(data ->> 'data-temperature') AS minTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",2025-01-28 13:40:54,8.50,11900.56,2025-01-28 13:40:47.182638,2025-01-28 13:40:54.870119,7.69,29.41,33.50,Query

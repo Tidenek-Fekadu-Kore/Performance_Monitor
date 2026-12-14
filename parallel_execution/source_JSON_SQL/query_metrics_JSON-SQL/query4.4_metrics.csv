@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFDataTypeName' IS NOT NULL",2025-01-24 16:57:12,4.87,10961.06,2025-01-24 16:55:58.901263,2025-01-24 16:57:12.850489,73.95,162.21,296.84,Query

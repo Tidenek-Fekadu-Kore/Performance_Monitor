@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query18_2_add_applicationID', 'collection': 'main_data', 'aggregate': [{'$match': {'applicationID': {'$exists': True}}}, {'$project': {'applicationID': '$applicationID', 'applicationIDPlusFive': {'$add': [{'$toDouble': '$applicationID'}, 5]}}}]}",2025-12-24 16:31:20,9.27,10049.63,2025-12-24 16:30:51.710349,2025-12-24 16:31:20.716122,29.01,121.04,106.75

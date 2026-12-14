@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'servertimestampUTC' IS NOT NULL",2025-03-06 13:44:24,15.90,13191.84,2025-03-06 13:43:42.880500,2025-03-06 13:44:24.217131,41.34,295.80,199.70,Query

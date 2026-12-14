@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT json_montoldre_row.line_number, json_file.app_name
+FROM connecsens.json_montoldre_row
+JOIN connecsens.json_file ON json_montoldre_row.file_id = json_file.id",2025-01-28 15:15:30,1.74,12101.76,2025-01-28 15:15:29.716990,2025-01-28 15:15:30.693668,0.98,0.76,4.33,Query

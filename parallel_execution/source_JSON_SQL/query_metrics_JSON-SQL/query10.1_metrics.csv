@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       SUM((data ->> 'data-node-batteryVoltage')::float) AS sumOfBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",2025-01-28 10:58:30,8.73,10682.85,2025-01-28 10:58:30.285584,2025-01-28 10:58:30.967962,0.68,2.68,2.67,Query

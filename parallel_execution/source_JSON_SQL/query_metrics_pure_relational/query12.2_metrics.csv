@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query12.2: Calculate the MIN applicationid 
+SELECT  deveui AS DeviceIdentifier,    
+       MIN(( applicationid)::float) AS Averageapplicationid,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-18 10:23:03,28.60,11726.76,2025-08-18 10:23:02.961788,2025-08-18 10:23:03.471473,0.51,6.56,2.19,Query

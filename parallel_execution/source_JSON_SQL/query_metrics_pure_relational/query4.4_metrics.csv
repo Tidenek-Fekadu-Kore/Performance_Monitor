@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query4.4: Retrieve all distinct rows where data-CNSSRFDataTypeName is not null
+--pgAdmin ,Total rows: 2235654
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE data_cnssrfdatatypename IS NOT NULL",2025-08-06 15:27:14,16.52,10879.72,2025-08-06 15:26:54.323536,2025-08-06 15:27:14.242610,19.92,148.04,79.36,Query

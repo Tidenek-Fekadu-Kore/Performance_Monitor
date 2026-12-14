@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query19.2:
+SELECT   applicationid AS temperature,
+    (( applicationid)::float - 5) AS applicationidminusFive     
+FROM public.relational_json_table_montoldre",2025-10-24 14:43:07,9.98,13232.62,2025-10-24 14:43:06.065956,2025-10-24 14:43:07.014465,0.95,4.26,4.60,Query

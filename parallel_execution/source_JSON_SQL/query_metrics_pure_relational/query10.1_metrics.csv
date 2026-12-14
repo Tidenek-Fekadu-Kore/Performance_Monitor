@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query10.1: Calculate the SUM data-node-batteryVoltage 
+SELECT  deveui AS DeviceIdentifier,    
+       SUM(( data_node_batteryVoltage)::float) AS AverageBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-12 16:23:56,22.73,11590.41,2025-08-12 16:23:56.228323,2025-08-12 16:23:56.757714,0.53,5.42,2.25,Query

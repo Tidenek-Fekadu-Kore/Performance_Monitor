@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query21.1:
+SELECT   data_node_batteryVoltage AS batteryVoltag,
+    (( data_node_batteryVoltage)::float / 5) AS batteryVoltagDivideFive   
+FROM public.relational_json_table_montoldre",2025-10-24 14:53:52,8.53,12802.03,2025-10-24 14:53:51.562805,2025-10-24 14:53:52.873749,1.31,5.03,6.15,Query

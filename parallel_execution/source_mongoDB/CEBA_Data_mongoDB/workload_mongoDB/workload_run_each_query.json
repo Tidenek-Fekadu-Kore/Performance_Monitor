@@ -1,0 +1,9 @@
+[
+{
+  "name": "Query1_all_timestamps",
+  "collection": "main_data",
+  "find": {"data-node-timestampUTC":{"$exists":true}},
+  "projection": { "data-node-timestampUTC": 1 ,"_id": 0}
+}
+]
+

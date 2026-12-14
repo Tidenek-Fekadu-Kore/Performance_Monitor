@@ -1,0 +1,3 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'data-CNSSRFDataTypeName'
+FROM connecsens.json_montoldre_row",2025-01-24 16:05:46,3.12,9573.24,2025-01-24 16:05:44.979436,2025-01-24 16:05:46.212525,1.23,1.73,4.32,Query

@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query2_5_devEUI_not_null', 'collection': 'main_data', 'find': {'devEUI': {'$exists': True, '$ne': None}}, 'projection': {}}",2025-12-25 14:10:27,17.35,11379.26,2025-12-25 14:09:59.210829,2025-12-25 14:10:27.318341,28.11,219.39,117.13

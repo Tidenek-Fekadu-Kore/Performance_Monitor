@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query5.5: Retrieve all rows of DeviceIdentifier
+--pgAdmin ,
+SELECT deveui AS DeviceIdentifier
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-12 15:06:27,14.75,11709.05,2025-08-12 15:06:27.305043,2025-08-12 15:06:27.706667,0.40,2.67,1.72,Query

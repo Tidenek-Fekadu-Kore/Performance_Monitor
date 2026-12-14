@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'applicationID' AS applicationID,    
+       MIN(data ->> 'applicationID') AS minapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",2025-01-28 13:44:21,6.30,11895.37,2025-01-28 13:44:10.493300,2025-01-28 13:44:21.094934,10.60,30.07,46.18,Query

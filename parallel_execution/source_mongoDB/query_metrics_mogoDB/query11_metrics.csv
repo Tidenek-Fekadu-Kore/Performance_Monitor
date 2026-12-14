@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query11_min_data_temperature', 'collection': 'main_data', 'aggregate': [{'$match': {'data-temperature': {'$exists': True}}}, {'$group': {'_id': None, 'MinTemperature': {'$min': {'$toDouble': '$data-temperature'}}, 'DeviceIdentifierCOUNT': {'$sum': {'cond': [{'$ne': ['devEUI', None]}, 1, 0]}}}}]}",2025-12-24 15:57:17,11.24,11056.85,2025-12-24 15:57:06.179193,2025-12-24 15:57:17.692183,11.51,58.25,46.62

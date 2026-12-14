@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query5.2: Retrieve all  rows of servertimestampUTC from  public.relational_json_table_montoldre
+--pgAdmin ,
+SELECT  servertimestamputc AS date
+FROM public.relational_json_table_montoldre
+GROUP BY date",2025-08-12 14:58:31,21.90,11925.16,2025-08-12 14:58:31.463956,2025-08-12 14:58:31.970602,0.51,4.99,2.21,Query

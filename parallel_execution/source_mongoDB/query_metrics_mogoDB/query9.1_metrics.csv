@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query9_1_data_node_batteryVoltage', 'collection': 'main_data', 'aggregate': [{'$match': {'data-node-batteryVoltage': {'$exists': True}}}, {'$group': {'_id': None, 'SumBatteryVoltage': {'$sum': {'$toDouble': '$data-node-batteryVoltage'}}, 'DeviceIdentifierCOUNT': {'$sum': {'cond': [{'$ne': ['$devEUI', None]}, 1, 0]}}}}]}",2025-12-24 13:19:42,13.22,8747.45,2025-12-24 13:19:17.210282,2025-12-24 13:19:42.483193,25.27,150.36,80.96

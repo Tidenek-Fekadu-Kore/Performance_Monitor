@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query18_add_temperature', 'collection': 'main_data', 'aggregate': [{'$match': {'data-temperature': {'$exists': True}}}, {'$project': {'temperature': '$data-temperature', 'temperaturePlusFive': {'$add': [{'$toDouble': '$data-temperature'}, 5]}}}]}",2025-12-24 16:21:27,15.75,8111.27,2025-12-24 16:21:14.510526,2025-12-24 16:21:27.510618,13.00,92.15,38.62

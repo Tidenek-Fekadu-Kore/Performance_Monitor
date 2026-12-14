@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       MIN(data ->> 'data-node-batteryVoltage') AS minBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",2025-01-28 13:42:35,8.03,11863.76,2025-01-28 13:42:27.421343,2025-01-28 13:42:35.215538,7.79,28.15,33.86,Query

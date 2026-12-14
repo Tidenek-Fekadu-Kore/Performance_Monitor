@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query15_data-temperature_not_null', 'collection': 'main_data', 'find': {'$and': [{'data-temperature': {'$exists': True}}, {'$expr': {'$ne': [{'$toDouble': '$data-temperature'}, None]}}]}, 'projection': {'data-temperature': 1, '_id': 0}}",2025-12-24 16:11:36,8.55,11686.84,2025-12-24 16:11:24.168263,2025-12-24 16:11:36.445609,12.28,47.26,52.55

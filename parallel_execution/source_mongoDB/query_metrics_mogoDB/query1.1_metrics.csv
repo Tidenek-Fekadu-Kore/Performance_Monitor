@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query1_1_all_CNSSRFDataTypeName', 'collection': 'main_data', 'find': {'data-CNSSRFDataTypeName': {'$exists': True}}, 'projection': {'data-CNSSRFDataTypeName': 1, '_id': 0}}",2025-12-25 13:46:26,17.76,11889.56,2025-12-25 13:45:57.820692,2025-12-25 13:46:26.211271,28.39,226.90,123.61

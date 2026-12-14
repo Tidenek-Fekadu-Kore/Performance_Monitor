@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query5_3_groupby_CNSSRFDataTypeName', 'collection': 'main_data', 'aggregate': [{'$match': {'data-CNSSRFDataTypeName': {'$exists': True}}}, {'$group': {'_id': '$data-CNSSRFDataTypeName'}}]}",2025-12-24 12:56:29,8.33,7892.48,2025-12-24 12:56:21.396798,2025-12-24 12:56:29.081897,7.69,28.79,22.21

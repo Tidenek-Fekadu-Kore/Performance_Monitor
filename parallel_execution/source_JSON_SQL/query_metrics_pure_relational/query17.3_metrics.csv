@@ -1,0 +1,18 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query17.2 split  json_montoldre_row table in  two based on the applicationid and combine them by their deveui
+CREATE TEMP TABLE relational_json_table_montoldre_part1 AS
+SELECT applicationid, deveui
+FROM public.relational_json_table_montoldre
+WHERE (applicationid::BIGINT) % 2 = 0",2025-12-30 12:59:00,29.66,11930.47,2025-12-30 12:58:59.122486,2025-12-30 12:59:00.444376,1.32,17.64,5.78,Query
+"CREATE TEMP TABLE relational_json_table_montoldre_part2 AS
+SELECT applicationid, deveui
+FROM public.relational_json_table_montoldre
+WHERE (applicationid::BIGINT) % 2 = 1",2025-12-30 12:59:00,30.94,11939.27,2025-12-30 12:59:00.506073,2025-12-30 12:59:00.823733,0.32,4.42,1.39,Query
+"-- Step 2: Join on 'deveui'
+SELECT p1.applicationid,
+       p1.deveui,
+       p2.applicationid AS matched_applicationid
+FROM relational_json_table_montoldre_part1 p1
+LEFT JOIN relational_json_table_montoldre_part2 p2
+       ON p1.deveui = p2.deveui 
+LIMIT 1000",2025-12-30 12:59:00,29.70,11942.35,2025-12-30 12:59:00.825730,2025-12-30 12:59:00.838140,0.01,0.17,0.05,Query

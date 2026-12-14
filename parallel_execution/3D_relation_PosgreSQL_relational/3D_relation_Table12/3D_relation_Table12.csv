@@ -1,0 +1,25 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type,Input_Rows,Output_Rows,,
+"SELECT a.applicationid, a.deveui
+FROM public.relational_json_table_montoldre a
+JOIN public.relational_json_table_montoldre b ON a.applicationid = b.applicationid;",It runs for so long,,,,,,,,SELF JOIN,,,,
+"--Query17.0:Total rows: 2235825 ,Query complete 00:00:38.651
+SELECT a.applicationid, a.deveui
+FROM public.relational_json_table_montoldre a
+JOIN public.relational_json_table_montoldre b
+  ON a.applicationid = b.applicationid
+LIMIT 1000",12/15/2025 13:50,6.75,9354.05,50:14.2,50:14.6,0.38,1.16,1.31,SELF JOIN LIMIT,1322,1000,,
+"-- Step 2: Join on 'deveui'
+SELECT p1.applicationid,
+       p1.deveui,
+       p2.applicationid AS matched_applicationid
+FROM relational_json_table_montoldre_part1 p1
+LEFT JOIN relational_json_table_montoldre_part2 p2
+       ON p1.deveui = p2.deveui 
+LIMIT 1000",12/30/2025 12:59,29.7,11942.35,59:00.8,59:00.8,0.01,0.17,0.05,SELECT LEFT JOIN JOIN LIMIT,1000,1000,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,, 

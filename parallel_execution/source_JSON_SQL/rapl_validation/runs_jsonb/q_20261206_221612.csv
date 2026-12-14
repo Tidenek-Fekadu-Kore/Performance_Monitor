@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,total_energy_consumption_memory_plus_cpu,Type
+"--Query1.4:Get all 'devEUI' values from montoldre-HWINFO
+--pgAdmin ,Total rows: 2235825 ,Query complete 00:00:04.317
+SELECT data ->> 'devEUI'
+FROM connecsens.json_montoldre_row",2026-12-06 22:14:49,24.49,12557.93,2026-12-06 22:14:47.131851,2026-12-06 22:14:49.137698,2.01,22.11,9.22,31.33,Query

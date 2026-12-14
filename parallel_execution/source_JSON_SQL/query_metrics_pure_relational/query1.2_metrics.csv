@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query1.2:Get all applicationName values from montoldre 
+--pgAdmin ,Total rows: 
+SELECT applicationname
+FROM public.relational_json_table_montoldre",2025-08-06 10:54:21,11.83,13015.51,2025-08-06 10:54:20.387645,2025-08-06 10:54:21.036355,0.65,3.45,3.09,Query

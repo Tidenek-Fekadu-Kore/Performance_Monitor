@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT  data ->> 'applicationID' AS applicationID,
+    ((data ->> 'applicationID')::float * 5) AS applicationIDMultiplyFive     
+FROM connecsens.json_montoldre_row",2025-01-28 16:24:38,6.08,10361.35,2025-01-28 16:24:36.532960,2025-01-28 16:24:38.158761,1.63,4.44,6.17,Query

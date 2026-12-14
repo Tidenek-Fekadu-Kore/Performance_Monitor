@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query12: Calculate the MIN of data-temperature 
+SELECT  deveui AS DeviceIdentifier,
+       MIN(( data_temperature)::float) AS AverageTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-18 10:18:24,17.95,11709.00,2025-08-18 10:18:23.762824,2025-08-18 10:18:24.191859,0.43,3.47,1.84,Query

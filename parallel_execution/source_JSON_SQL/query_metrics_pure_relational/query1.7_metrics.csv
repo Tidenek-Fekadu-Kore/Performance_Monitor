@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query1.7:Retrieve all rows where timestampUTC is not null 
+--pgAdmin ,Total rows: 
+SELECT data_node_timestamputc                                            
+FROM public.relational_json_table_montoldre
+WHERE data_node_timestamputc IS NOT NULL",2025-11-03 11:27:14,23.74,11741.68,2025-11-03 11:27:13.708510,2025-11-03 11:27:14.693639,0.99,10.52,4.24,Query

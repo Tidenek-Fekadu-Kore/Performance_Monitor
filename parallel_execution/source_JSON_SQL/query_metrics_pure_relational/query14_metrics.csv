@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query14: Calculate the MAX of data-temperature 
+SELECT  deveui AS DeviceIdentifier,
+       MAX(( data_temperature)::float) AS maxTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-18 10:37:33,22.95,11342.47,2025-08-18 10:37:32.921452,2025-08-18 10:37:33.355683,0.43,4.48,1.80,Query

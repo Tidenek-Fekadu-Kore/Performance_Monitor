@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query17.0:Total rows: 2235825 ,Query complete 00:00:38.651
+SELECT json_montoldre_row.data, json_file.file_name
+FROM connecsens.json_montoldre_row
+JOIN connecsens.json_file ON json_montoldre_row.file_id = json_file.id
+LIMIT 1000",2025-04-17 17:37:07,10.30,13902.59,2025-04-17 17:37:06.849154,2025-04-17 17:37:07.168879,0.32,1.48,1.63,Query

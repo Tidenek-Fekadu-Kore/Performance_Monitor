@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query3.4: Get distinct data-CNSSRFDataTypeName 
+--pgAdmin ,Total rows: 
+SELECT DISTINCT data_cnssrfdatatypename
+FROM public.relational_json_table_montoldre",2025-08-06 15:14:49,18.60,9890.05,2025-08-06 15:14:49.541038,2025-08-06 15:14:49.866394,0.33,2.72,1.18,Query

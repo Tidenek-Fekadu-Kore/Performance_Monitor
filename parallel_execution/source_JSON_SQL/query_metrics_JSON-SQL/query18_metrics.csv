@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT  data ->> 'data-temperature' AS Temperature,
+    ((data ->> 'data-temperature')::float + 5) AS TemperaturePlusFive     
+FROM connecsens.json_montoldre_row",2025-01-28 15:59:56,7.24,10630.77,2025-01-28 15:59:55.343108,2025-01-28 15:59:56.738797,1.40,4.55,5.43,Query

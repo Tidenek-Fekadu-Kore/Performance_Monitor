@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query10.2: Calculate the SUM applicationID 
+SELECT  deveui AS DeviceIdentifier,    
+       SUM((applicationid)::float) AS AverageapplicationID,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-12 16:24:46,22.80,11609.22,2025-08-12 16:24:45.850484,2025-08-12 16:24:46.349652,0.50,5.12,2.12,Query

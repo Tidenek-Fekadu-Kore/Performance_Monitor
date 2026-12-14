@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT    
+       SUM((data ->> 'data-node-batteryVoltage')::float) AS averageBatteryVoltage
+FROM connecsens.json_montoldre_row
+-- Query9.2: Calculate the average 'applicationID' ' for each 'devEUI'",2025-01-28 10:51:40,8.10,10877.34,2025-01-28 10:51:39.520492,2025-01-28 10:51:40.091907,0.57,2.08,2.28,Query

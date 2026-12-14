@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query10: Calculate the SUM of data-temperature 
+SELECT  deveui AS DeviceIdentifier,
+       SUM(( data_temperature)::float) AS AverageTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-12 16:23:06,19.65,11568.79,2025-08-12 16:23:05.738111,2025-08-12 16:23:06.233322,0.50,4.38,2.10,Query

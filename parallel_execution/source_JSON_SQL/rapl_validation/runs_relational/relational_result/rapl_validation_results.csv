@@ -1,0 +1,5 @@
+query,duration_s,rapl_j,ecc_j,ratio_ecc_over_rapl,n_power_samples
+-- Query2.2: Retrieve all rows where dat,28.736406,394.6493273567095,288.78,0.7317382293141019,235
+-- Query11: Calculate the MIN of data-te,1.007182,37.726167165713264,12.24,0.32444324243794637,10
+-- Query18.1:Addition-HWINFO SELECT data,1.47301,30.045129426057336,17.07,0.5681453309099627,14
+-- Query4.1: Retrieve all rows where app,111.946428,366.18033278077326,1139.3,3.111308549391925,896

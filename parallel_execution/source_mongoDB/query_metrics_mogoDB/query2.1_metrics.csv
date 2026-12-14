@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query2_1_CNSSRFConfigMM3Hash32_not_null', 'collection': 'main_data', 'find': {'data-CNSSRFConfigMM3Hash32': {'$exists': True, '$ne': None}}, 'projection': {}}",2025-12-25 14:04:59,17.91,11336.00,2025-12-25 14:04:31.210963,2025-12-25 14:04:59.989853,28.78,231.99,119.47

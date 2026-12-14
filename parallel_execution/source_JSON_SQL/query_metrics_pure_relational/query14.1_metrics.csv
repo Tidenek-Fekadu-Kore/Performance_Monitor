@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query14.1: Calculate the MAX data-node-batteryVoltage 
+SELECT  deveui AS DeviceIdentifier,    
+       MAX((data_node_batteryVoltage)::float) AS maxBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-18 10:39:57,22.80,11364.96,2025-08-18 10:39:56.628513,2025-08-18 10:39:57.147715,0.52,5.33,2.16,Query

@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query3.5: Get distinct devEUI
+--pgAdmin ,Total rows: 
+SELECT DISTINCT deveui
+FROM public.relational_json_table_montoldre",2025-08-06 15:16:10,23.50,10203.97,2025-08-06 15:16:09.857785,2025-08-06 15:16:10.242091,0.38,4.06,1.44,Query

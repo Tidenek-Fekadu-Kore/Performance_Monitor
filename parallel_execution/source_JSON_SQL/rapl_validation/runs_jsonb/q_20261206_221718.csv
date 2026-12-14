@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,total_energy_consumption_memory_plus_cpu,Type
+"-- Query5: Retrieve all rows where 'data-node-timestampUTC' from  connecsens.json_montoldre_row-HWINFO
+--pgAdmin ,
+SELECT data ->> 'data-node-timestampUTC' AS Timestamp
+FROM connecsens.json_montoldre_row
+GROUP BY Timestamp",2026-12-06 22:16:14,21.99,12368.24,2026-12-06 22:16:12.494969,2026-12-06 22:16:14.272301,1.78,17.59,8.05,25.64,Query

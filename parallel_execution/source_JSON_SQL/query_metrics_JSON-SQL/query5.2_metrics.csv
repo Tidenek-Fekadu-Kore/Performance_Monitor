@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'servertimestampUTC' AS date
+FROM connecsens.json_montoldre_row
+GROUP BY date",2025-01-24 17:02:52,3.10,9422.61,2025-01-24 17:02:52.210559,2025-01-24 17:02:52.917390,0.71,0.99,2.44,Query

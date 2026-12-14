@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query5_groupby_data_node_timestampUTC', 'collection': 'main_data', 'aggregate': [{'$match': {'data-node-timestampUTC': {'$exists': True}}}, {'$group': {'_id': '$data-node-timestampUTC'}}]}",12/24/2025 12:53,7.51,7482.72,53:43.7,53:51.1,7.45,25.15,20.4

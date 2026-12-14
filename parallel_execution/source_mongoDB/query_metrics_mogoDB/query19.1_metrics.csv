@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query19_1_subtract_batteryVoltage', 'collection': 'main_data', 'aggregate': [{'$match': {'data-node-batteryVoltage': {'$exists': True}}}, {'$project': {'batteryVoltage': '$data-node-batteryVoltage', 'batteryVoltageMinusFive': {'$subtract': [{'$toDouble': '$data-node-batteryVoltage'}, 5]}}}]}",2025-12-24 16:33:52,11.18,9936.40,2025-12-24 16:33:25.383756,2025-12-24 16:33:52.291374,26.91,135.32,97.91

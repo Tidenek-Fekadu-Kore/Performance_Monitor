@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'applicationID' AS applicationID,    
+       MAX(data ->> 'applicationID') AS maxapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",2025-01-28 13:52:18,7.33,11594.68,2025-01-28 13:52:13.775223,2025-01-28 13:52:18.890745,5.12,16.88,21.72,Query

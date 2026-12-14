@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query5.3: Retrieve all rows of data_cnssrfdatatypename 
+--pgAdmin ,
+SELECT data_cnssrfdatatypename AS measureName
+FROM public.relational_json_table_montoldre
+GROUP BY measureName",2025-08-12 15:00:36,20.05,11771.80,2025-08-12 15:00:35.806224,2025-08-12 15:00:36.121811,0.32,2.85,1.36,Query

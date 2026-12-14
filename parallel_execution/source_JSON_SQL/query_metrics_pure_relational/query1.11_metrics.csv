@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query1.11:Retrieve all rows where deveui is not null 
+--pgAdmin ,Total rows: 
+SELECT  deveui
+FROM public.relational_json_table_montoldre
+WHERE  deveui IS NOT NULL",2025-08-06 11:12:41,16.32,13574.98,2025-08-06 11:12:40.764365,2025-08-06 11:12:41.721611,0.96,7.03,4.76,Query

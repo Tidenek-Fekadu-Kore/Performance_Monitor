@@ -1,0 +1,21 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type,Input_Rows,Output_Rows,,
+"SELECT json_montoldre_row.data, json_file.file_name
+FROM connecsens.json_montoldre_row
+JOIN connecsens.json_file ON json_montoldre_row.file_id = json_file.id",1/28/2025 14:48,6.28,13939.55,48:07.1,48:45.8,38.7,109.37,197.56,SELECT JOIN ,2243299,1000,,
+"--Query17.0:Total rows: 2235825 ,Query complete 00:00:38.651
+SELECT json_montoldre_row.data, json_file.file_name
+FROM connecsens.json_montoldre_row
+JOIN connecsens.json_file ON json_montoldre_row.file_id = json_file.id
+LIMIT 1000",4/17/2025 17:37,10.3,13902.59,37:06.8,37:07.2,0.32,1.48,1.63,SELECT JOIN LIMIT,1000,1000,,
+"SELECT p1.data, json_file.file_name
+FROM json_montoldre_row_part1 p1
+LEFT JOIN json_montoldre_row_part2 p2 ON p1.devEUI = p2.devEUI
+JOIN connecsens.json_file ON p1.file_id = json_file.id
+LIMIT 1000",3/6/2025 15:41,12.61,8903.4,41:44.6,41:49.7,5.1,28.91,16.61,SELECT LEFT JOIN JOIN LIMIT,3453,1000,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,, 

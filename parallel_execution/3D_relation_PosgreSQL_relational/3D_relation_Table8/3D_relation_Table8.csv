@@ -1,0 +1,43 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type,Input_Rows,Output_Rows,,
+#NOM?,8/13/2025 12:18,19.82,11099.22,18:40.5,18:41.3,0.82,7.32,3.33,SELECT DISTINCT ,2235825,119166,,
+#NOM?,8/6/2025 15:14,18.6,9890.05,14:49.5,14:49.9,0.33,2.72,1.18,SELECT DISTINCT ,2235825,19,,
+#NOM?,8/6/2025 11:59,23.4,9375.01,59:50.6,59:50.9,0.37,3.86,1.26,SELECT DISTINCT ,2235825,1,,
+#NOM?,8/6/2025 12:01,25.25,9876.23,01:27.4,01:27.7,0.33,3.78,1.2,SELECT DISTINCT ,2235825,50,,
+#NOM?,8/6/2025 15:16,23.5,10203.97,16:09.9,16:10.2,0.38,4.06,1.44,SELECT DISTINCT ,2235825,10,,
+#NOM?,8/6/2025 15:12,19.62,9985.72,12:56.5,12:57.5,1,8.84,3.66,SELECT DISTINCT ,2235825,122098,,
+"-- Query4.5: Retrieve all distinct rows where data-node-timestampUTC is not null
+--pgAdmin ,Total rows: 2225771
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE data_node_timestamputc  IS NOT NULL",8/13/2025 12:29,21.32,12877.12,28:58.8,29:19.0,20.17,193.53,95.14,SELECT DISTINCT * WHERE ,2235825,2225051,,
+"-- Query4.4: Retrieve all distinct rows where data-CNSSRFDataTypeName is not null
+--pgAdmin ,Total rows: 2235654
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE data_cnssrfdatatypename IS NOT NULL",8/6/2025 15:27,16.52,10879.72,26:54.3,27:14.2,19.92,148.04,79.36,SELECT DISTINCT * WHERE ,2235825,2234741,,
+"-- Query4.1: Retrieve all rows where applicationName is not null
+--pgAdmin ,Total rows: 2235825
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE applicationname IS NOT NULL",8/6/2025 15:19,30.01,11513.47,19:13.0,19:34.5,21.57,291.26,90.93,SELECT DISTINCT * WHERE ,2235825,2234912,, 
+"-- Query4.3: Retrieve all rows where data-CNSSRFConfigMM3Hash32 is not null
+--pgAdmin ,Total rows: 2225872
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE data_cnssrfconfigmm3hash32 IS NOT NULL",8/6/2025 15:25,22.83,11562.1,25:38.7,25:58.8,20.08,206.28,85,SELECT DISTINCT * WHERE ,2235825,2225152,,
+"-- Query4.2: Retrieve all distinct rows where devEUI is not null
+--pgAdmin ,Total rows: 2235825
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE deveui IS NOT NULL",8/6/2025 15:24,18.73,11131.3,23:43.4,24:03.8,20.38,171.8,83.09,SELECT DISTINCT * WHERE ,2235825,2234912,,
+"-- Query4.6: Retrieve all distinct rows where servertimestamputc is not null
+--pgAdmin ,Total rows: 2225771
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE servertimestamputc  IS NOT NULL",8/6/2025 15:31,17.68,10910.52,30:48.5,31:09.1,20.61,163.93,82.34,SELECT DISTINCT * WHERE ,2235825,2234912,,
+#NOM?,8/13/2025 12:32,18.62,10173.91,32:26.3,32:27.1,0.83,6.96,3.09,SELECT  GROUP BY ,2235825,119166,,
+#NOM?,8/12/2025 15:00,20.05,11771.8,00:35.8,00:36.1,0.32,2.85,1.36,SELECT  GROUP BY ,2235825,19,,
+#NOM?,8/12/2025 15:03,29.2,11947.71,03:53.4,03:53.7,0.32,4.2,1.4,SELECT  GROUP BY ,2235825,1,,
+#NOM?,8/12/2025 14:55,26.75,10981.61,55:53.8,55:54.2,0.37,4.45,1.49,SELECT  GROUP BY ,2235825,50,,
+#NOM?,8/12/2025 15:06,14.75,11709.05,06:27.3,06:27.7,0.4,2.67,1.72,SELECT  GROUP BY ,2235825,10,,
+#NOM?,8/12/2025 14:58,21.9,11925.16,58:31.5,58:32.0,0.51,4.99,2.21,SELECT  GROUP BY ,2235825,122098,,

@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'devEUI' IS NOT NULL",2025-01-24 16:51:25,4.75,11058.32,2025-01-24 16:50:12.859352,2025-01-24 16:51:25.979228,73.12,156.13,296.11,Query

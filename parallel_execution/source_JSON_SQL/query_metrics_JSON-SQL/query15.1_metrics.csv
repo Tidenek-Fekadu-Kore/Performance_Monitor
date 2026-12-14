@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT 
+    data ->> 'data-node-batteryVoltage'
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-node-batteryVoltage' AS float) IS NOT NULL",2025-01-28 13:53:44,3.83,10945.81,2025-01-28 13:53:42.606029,2025-01-28 13:53:44.447969,1.84,3.18,7.38,Query

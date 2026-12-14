@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'data-temperature' AS temperature, 
+       SUM((data ->> 'data-temperature')::float) AS sumOfTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",2025-01-28 10:57:33,9.30,10649.37,2025-01-28 10:57:32.803047,2025-01-28 10:57:33.326811,0.52,2.19,2.04,Query

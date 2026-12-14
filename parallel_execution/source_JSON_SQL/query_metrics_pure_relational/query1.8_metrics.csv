@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query1.8:Retrieve all rows where data_cnssrfdatatypename is not null 
+--pgAdmin ,Total rows: 2235654
+SELECT  data_cnssrfdatatypename
+FROM public.relational_json_table_montoldre
+WHERE  data_cnssrfdatatypename IS NOT NULL",2025-08-06 11:07:43,15.25,13761.71,2025-08-06 11:07:43.185930,2025-08-06 11:07:43.977954,0.79,5.44,3.99,Query

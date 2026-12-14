@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'applicationName' AS applicationName
+FROM connecsens.json_montoldre_row
+GROUP BY applicationName",2025-01-27 10:57:25,4.19,10744.71,2025-01-27 10:57:23.359181,2025-01-27 10:57:25.024080,1.66,3.14,6.55,Query

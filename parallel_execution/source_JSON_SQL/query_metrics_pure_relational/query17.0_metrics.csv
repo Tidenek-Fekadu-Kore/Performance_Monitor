@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query17.0:Total rows: 2235825 ,Query complete 00:00:38.651
+SELECT a.applicationid, a.deveui
+FROM public.relational_json_table_montoldre a
+JOIN public.relational_json_table_montoldre b
+  ON a.applicationid = b.applicationid
+LIMIT 1000",2025-12-15 13:50:14,6.75,9354.05,2025-12-15 13:50:14.201412,2025-12-15 13:50:14.583158,0.38,1.16,1.31,Query

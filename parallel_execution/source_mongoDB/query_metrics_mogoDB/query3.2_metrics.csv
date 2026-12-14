@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query3_2_distinct_data_node_timestampUTC', 'collection': 'main_data', 'distinct': 'data-node-timestampUTC', 'query': {'data-node-timestampUTC': {'$exists': True}}}",2025-12-24 12:38:02,9.29,7175.68,2025-12-24 12:37:50.489635,2025-12-24 12:38:02.342840,11.85,49.55,31.15

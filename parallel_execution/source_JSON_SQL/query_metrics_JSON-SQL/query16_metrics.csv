@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data->> 'data-temperature' AS temperature
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-temperature' AS float) IS NOT NULL
+GROUP BY temperature",2025-01-28 15:55:19,7.95,10660.70,2025-01-28 15:55:18.353499,2025-01-28 15:55:19.482553,1.13,4.04,4.41,Query

@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query7_2_avg_applicationID', 'collection': 'main_data', 'aggregate': [{'$match': {'applicationID': {'$exists': True}}}, {'$group': {'_id': None, 'AverageApplicationID': {'$avg': {'$toDouble': '$applicationID'}}, 'DeviceIdentifierCOUNT': {'$sum': {'cond': [{'$ne': ['$devEUI', None]}, 1, 0]}}}}]}",2025-12-24 13:08:14,10.40,8006.70,2025-12-24 13:07:48.961378,2025-12-24 13:08:14.627838,25.67,120.06,75.26

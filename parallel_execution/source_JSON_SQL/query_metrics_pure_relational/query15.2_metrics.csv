@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query15.2: CAST
+SELECT  applicationid
+FROM 
+    public.relational_json_table_montoldre
+WHERE 
+    CAST( applicationid AS integer) IS NOT NULL",2025-10-24 16:18:03,16.27,13070.24,2025-10-24 16:18:02.424678,2025-10-24 16:18:03.256952,0.83,6.10,3.98,Query

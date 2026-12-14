@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query4.3: Retrieve all rows where data-CNSSRFConfigMM3Hash32 is not null
+--pgAdmin ,Total rows: 2225872
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE data_cnssrfconfigmm3hash32 IS NOT NULL",2025-08-06 15:25:58,22.83,11562.10,2025-08-06 15:25:38.740215,2025-08-06 15:25:58.815531,20.08,206.28,85.00,Query

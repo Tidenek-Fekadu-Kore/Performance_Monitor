@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query5_5_groupby_devEUI', 'collection': 'main_data', 'aggregate': [{'$match': {'devEUI': {'$exists': True}}}, {'$group': {'_id': '$devEUI'}}]}",2025-12-24 12:58:09,11.19,8025.64,2025-12-24 12:58:03.320702,2025-12-24 12:58:09.063203,5.74,28.91,16.88

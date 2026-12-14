@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query16_groupby_data_temperature', 'collection': 'main_data', 'aggregate': [{'$match': {'data-temperature': {'$exists': True}}}, {'$match': {'$expr': {'$ne': [{'$toDouble': '$data-temperature'}, None]}}}, {'$group': {'_id': '$data-temperature'}}]}",2025-12-24 16:17:14,13.00,7535.40,2025-12-24 16:17:02.014922,2025-12-24 16:17:14.043887,12.03,70.36,33.19

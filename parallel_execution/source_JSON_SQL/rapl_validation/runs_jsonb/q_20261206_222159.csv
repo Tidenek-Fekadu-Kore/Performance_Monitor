@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,total_energy_consumption_memory_plus_cpu,Type
+"-- Query2.2: Retrieve all rows where 'data-node-timestampUTC' is not null-HWINFO
+--pgAdmin ,Total rows: 2225771 ,Query complete 00:00:54.569
+SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-node-timestampUTC' IS NOT NULL",2026-12-06 22:19:50,21.36,13812.97,2026-12-06 22:18:31.644467,2026-12-06 22:19:50.839807,79.20,761.09,400.61,1161.70,Query

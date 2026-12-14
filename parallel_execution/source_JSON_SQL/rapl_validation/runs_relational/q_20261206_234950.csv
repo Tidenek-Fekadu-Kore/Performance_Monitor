@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,total_energy_consumption_memory_plus_cpu,Type
+"-- Query11: Calculate the MIN of data-temperature- -HWINFO
+SELECT 
+       MIN( data_temperature),
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",2026-12-06 23:48:43,27.00,11760.82,2026-12-06 23:48:42.477193,2026-12-06 23:48:43.484375,1.01,12.24,4.34,16.58,Query

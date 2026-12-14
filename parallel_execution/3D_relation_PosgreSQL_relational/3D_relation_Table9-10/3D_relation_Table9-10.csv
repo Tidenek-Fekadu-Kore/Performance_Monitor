@@ -1,0 +1,133 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type,Input_Rows,Output_Rows
+"-- Query7: Calculate the average of data-temperature from the public.relational_json_table_montoldre 
+--pgAdmin ,
+SELECT 
+       AVG(( data_temperature)::float) AS AverageTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",8/12/2025 15:38,26,11631.18,38:18.2,38:18.5,0.38,4.46,1.63,SELECT AVG ,2235825,1
+"-- Query7.1: Calculate the average data-node-batteryVoltage from the public.relational_json_table_montoldre 
+--pgAdmin ,
+SELECT    
+       AVG(( data_node_batteryvoltage)::float) AS AverageBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",8/12/2025 16:00,28.3,11910.82,00:50.2,00:50.6,0.48,6.15,2.11,SELECT AVG ,2235825,1
+"-- Query7.2: Calculate the average applicationID from the public.relational_json_table_montoldre 
+--pgAdmin ,
+SELECT 
+       AVG((applicationid)::float) AS AverageApplicationID,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM 
+    public.relational_json_table_montoldre",8/12/2025 16:05,25.97,11606.64,05:09.8,05:10.3,0.5,5.89,2.14,SELECT AVG ,2235825,1
+"-- Query8: Calculate the average of data-temperature 
+SELECT  deveui AS DeviceIdentifier, 
+       AVG((data_temperature)::float) AS AverageTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/12/2025 16:11,18.75,11747.01,11:22.3,11:22.8,0.47,3.92,2,SELECT AVG GROUP BY ,2235825,10
+"-- Query8.1: Calculate the average data-node-batteryVoltage  
+SELECT  deveui AS DeviceIdentifier,    
+       AVG((data_node_batteryvoltage)::float) AS AverageBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/12/2025 16:12,24.97,11784.27,12:57.6,12:58.2,0.53,5.93,2.28,SELECT AVG GROUP BY ,2235825,10
+"-- Query8.2: Calculate the average applicationID  
+SELECT  deveui AS DeviceIdentifier, 
+       AVG((applicationid)::float) AS AverageapplicationID,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/12/2025 16:14,21.27,11786.3,14:39.1,14:39.6,0.5,4.78,2.16,SELECT AVG GROUP BY ,2235825,10
+"-- Query9: Calculate the SUM of data-temperature 
+SELECT 
+       SUM(( data_temperature)::float) AS sumTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",8/12/2025 16:16,18.4,11648.45,16:22.9,16:23.3,0.38,3.12,1.61,SELECT SUM ,2235825,1
+"-- Query9.1: Calculate the SUM data-node-batteryVoltage 
+SELECT    
+       SUM(( data_node_batteryVoltage)::float) AS sumBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",8/12/2025 16:18,13.55,11703.96,18:30.0,18:30.5,0.47,2.85,2,SELECT SUM ,2235825,1
+"-- Query9.2: Calculate the SUM applicationID  for each deveui 
+SELECT  
+       SUM((applicationid)::float) AS sumApplicationID,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",8/12/2025 16:20,24.65,11622.06,20:13.6,20:14.0,0.42,4.62,1.77,SELECT SUM ,2235825,1
+"-- Query10: Calculate the SUM of data-temperature 
+SELECT  deveui AS DeviceIdentifier,
+       SUM(( data_temperature)::float) AS AverageTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/12/2025 16:23,19.65,11568.79,23:05.7,23:06.2,0.5,4.38,2.1,SELECT SUM GROUP BY ,2235825,10
+"-- Query10.1: Calculate the SUM data-node-batteryVoltage 
+SELECT  deveui AS DeviceIdentifier,    
+       SUM(( data_node_batteryVoltage)::float) AS AverageBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/12/2025 16:23,22.73,11590.41,23:56.2,23:56.8,0.53,5.42,2.25,SELECT SUM GROUP BY ,2235825,10
+"-- Query10.2: Calculate the SUM applicationID 
+SELECT  deveui AS DeviceIdentifier,    
+       SUM((applicationid)::float) AS AverageapplicationID,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/12/2025 16:24,22.8,11609.22,24:45.8,24:46.3,0.5,5.12,2.12,SELECT SUM GROUP BY ,2235825,10
+"-- Query11: Calculate the MIN of data-temperature
+SELECT 
+       MIN( data_temperature),
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",11/10/2025 20:42,12.73,13933.55,42:28.5,42:29.8,1.27,7.27,6.47,SELECT MIN,2235825,1
+"-- Query11.1: Calculate the MIN data-node-batteryVoltage  for each deveui 
+SELECT    
+       MIN( data_node_batteryVoltage) ,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",8/18/2025 10:09,22.85,12097.01,09:58.2,09:58.6,0.36,3.7,1.59,SELECT MIN,2235825,1
+"-- Query11.2: Calculate the MIN applicationid  for each deveui 
+SELECT 
+       MIN(applicationid),
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM 
+    public.relational_json_table_montoldre",8/18/2025 10:12,20.2,11834.95,12:17.2,12:17.6,0.39,3.57,1.7,SELECT MIN,2235825,1
+"-- Query12: Calculate the MIN of data-temperature 
+SELECT  deveui AS DeviceIdentifier,
+       MIN(( data_temperature)::float) AS AverageTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/18/2025 10:18,17.95,11709,18:23.8,18:24.2,0.43,3.47,1.84,SELECT MIN GROUP BY,2235825,10
+"-- Query12.1: Calculate the MIN data-node-batteryVoltage 
+SELECT  deveui AS DeviceIdentifier,    
+       MIN((data_node_batteryVoltage)::float) AS AverageBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/18/2025 10:21,29.7,11771.42,21:08.7,21:09.3,0.52,7.01,2.26,SELECT MIN GROUP BY,2235825,10
+"-- Query12.2: Calculate the MIN applicationid 
+SELECT  deveui AS DeviceIdentifier,    
+       MIN(( applicationid)::float) AS Averageapplicationid,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/18/2025 10:23,28.6,11726.76,23:03.0,23:03.5,0.51,6.56,2.19,SELECT MIN GROUP BY,2235825,10
+"-- Query13: Calculate the MAX of data-temperature  
+SELECT 
+       MAX( data_temperature) AS maxTemperature
+FROM public.relational_json_table_montoldre",8/18/2025 10:24,26.75,11726.2,24:11.3,24:11.7,0.36,4.31,1.54,SELECT MAX ,2235825,1
+#NOM?,8/18/2025 10:26,21.85,11626.91,26:41.4,26:41.7,0.32,3.18,1.38,SELECT MAX ,2235825,1
+"-- Query13.2: Calculate the MAXapplicationid 
+SELECT 
+       MAX( applicationid) AS maxapplicationid
+FROM 
+    public.relational_json_table_montoldre",8/18/2025 10:36,24.65,11664.35,36:04.1,36:04.4,0.32,3.56,1.37,SELECT MAX ,2235825,1
+"-- Query14: Calculate the MAX of data-temperature 
+SELECT  deveui AS DeviceIdentifier,
+       MAX(( data_temperature)::float) AS maxTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/18/2025 10:37,22.95,11342.47,37:32.9,37:33.4,0.43,4.48,1.8,SELECT MAX GROUP BY ,2235825,10
+"-- Query14.1: Calculate the MAX data-node-batteryVoltage 
+SELECT  deveui AS DeviceIdentifier,    
+       MAX((data_node_batteryVoltage)::float) AS maxBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/18/2025 10:39,22.8,11364.96,39:56.6,39:57.1,0.52,5.33,2.16,SELECT MAX GROUP BY ,2235825,10
+"-- Query14.2: Calculate the MAX applicationid 
+SELECT  deveui AS DeviceIdentifier,    
+       MAX(( applicationid)::float) AS maxapplicationid,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",8/18/2025 10:42,16.67,11220.13,42:32.8,42:33.4,0.55,4.15,2.27,SELECT MAX GROUP BY ,2235825,10

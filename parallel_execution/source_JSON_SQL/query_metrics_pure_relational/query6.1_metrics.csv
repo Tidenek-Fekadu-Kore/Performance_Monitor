@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query6.1: Retrieve all rows of data_cnssrfconfigmm3hash32 
+--pgAdmin ,Total rows: 50
+SELECT  data_cnssrfconfigmm3hash32 AS CNSSRFConfigMM3Hash32
+FROM public.relational_json_table_montoldre
+GROUP BY CNSSRFConfigMM3Hash32",2025-08-12 15:11:35,16.25,11679.32,2025-08-12 15:11:34.965481,2025-08-12 15:11:35.297737,0.33,2.43,1.42,Query

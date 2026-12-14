@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query4.5: Retrieve all distinct rows where data-node-timestampUTC is not null
+--pgAdmin ,Total rows: 2225771
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE data_node_timestamputc  IS NOT NULL",2025-08-13 12:29:18,21.32,12877.12,2025-08-13 12:28:58.778214,2025-08-13 12:29:18.953209,20.17,193.53,95.14,Query

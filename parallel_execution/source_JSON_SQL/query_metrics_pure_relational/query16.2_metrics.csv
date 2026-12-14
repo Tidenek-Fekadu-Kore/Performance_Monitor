@@ -1,0 +1,8 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query16.2: CAST with GROUPBY
+SELECT applicationid AS applicationid
+FROM 
+    public.relational_json_table_montoldre
+WHERE 
+    CAST( applicationid AS float) IS NOT NULL
+GROUP BY applicationid",2025-10-23 14:43:38,18.80,12458.28,2025-10-23 14:43:38.176217,2025-10-23 14:43:38.557446,0.38,3.23,1.74,Query

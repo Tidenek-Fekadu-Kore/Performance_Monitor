@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query7_avg_data-temperature', 'collection': 'main_data', 'aggregate': [{'$match': {'data-temperature': {'$exists': True}}}, {'$group': {'_id': None, 'AverageBatteryVoltage': {'$avg': {'$toDouble': '$data-temperature'}}, 'DeviceIdentifierCOUNT': {'$sum': {'cond': [{'$ne': ['$devEUI', None]}, 1, 0]}}}}]}",2025-12-24 13:02:54,8.55,7997.68,2025-12-24 13:02:41.518916,2025-12-24 13:02:54.903951,13.39,51.53,39.20

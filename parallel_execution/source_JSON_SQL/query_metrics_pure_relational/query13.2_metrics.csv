@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query13.2: Calculate the MAXapplicationid 
+SELECT 
+       MAX( applicationid) AS maxapplicationid
+FROM 
+    public.relational_json_table_montoldre",2025-08-18 10:36:04,24.65,11664.35,2025-08-18 10:36:04.077786,2025-08-18 10:36:04.398551,0.32,3.56,1.37,Query

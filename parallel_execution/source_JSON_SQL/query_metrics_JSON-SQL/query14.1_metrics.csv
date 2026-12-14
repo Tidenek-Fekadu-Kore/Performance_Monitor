@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       MAX(data ->> 'data-node-batteryVoltage') AS maxBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",2025-01-28 13:51:10,8.91,11625.11,2025-01-28 13:51:01.014777,2025-01-28 13:51:10.368921,9.35,37.51,39.82,Query

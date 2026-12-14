@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query18.1:Addition
+SELECT  data_node_batteryVoltage AS Temperature,
+    ((data_node_batteryVoltage) ::float + 5) AS batteyVoltagePlusFive     
+FROM public.relational_json_table_montoldre",2025-10-28 11:58:06,17.59,12250.38,2025-10-28 11:58:05.360279,2025-10-28 11:58:06.707996,1.35,10.67,6.05,Query

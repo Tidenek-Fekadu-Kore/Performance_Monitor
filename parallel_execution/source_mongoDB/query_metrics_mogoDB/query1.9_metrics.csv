@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query1_9_applicationName_not_null', 'collection': 'main_data', 'find': {'applicationName': {'$exists': True, '$ne': None}}, 'projection': {'applicationName': 1, '_id': 0}}",2025-12-25 13:57:25,22.10,11755.83,2025-12-25 13:56:57.247666,2025-12-25 13:57:25.960570,28.71,285.55,123.61

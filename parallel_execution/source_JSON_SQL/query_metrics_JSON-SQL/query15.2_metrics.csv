@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT 
+    data ->> 'applicationID'
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'applicationID' AS integer) IS NOT NULL",2025-01-28 13:54:39,4.59,10931.55,2025-01-28 13:54:37.733638,2025-01-28 13:54:39.115027,1.38,2.85,5.53,Query

@@ -1,0 +1,1450 @@
+
+Query1: Get all data-node-timestampUTC
+{
+  "name": "Query1_all_timestamps",
+  "collection": "main_data",
+  "find": {"data-node-timestampUTC":{"$exists":true}},
+  "projection": { "data-node-timestampUTC": 1 ,"_id": 0}
+}
+
+
+Query1.1: Get all data-CNSSRFDataTypeName
+{
+  "name": "Query1_1_all_CNSSRFDataTypeName",
+  "collection": "main_data",
+  "find": {"data-CNSSRFDataTypeName":{"$exists":true}},
+  "projection": { "data-CNSSRFDataTypeName": 1 ,"_id": 0}
+}
+
+Query1.2: Get all applicationName
+{
+  "name": "Query1_2_applicationName",
+  "collection": "main_data",
+  "find": {"applicationName":{"$exists":true}},
+  "projection": { "applicationName": 1,"_id": 0 }
+}
+
+Query1.3: Get all data-CNSSRFConfigMM3Hash32
+{
+  "name": "Query1_3_CNSSRFConfigMM3Hash32",
+  "collection": "main_data",
+  "find": {"data-CNSSRFConfigMM3Hash32":{"$exists":true}},
+  "projection": { "data-CNSSRFConfigMM3Hash32": 1,"_id": 0 }
+}
+
+Query1.4: Get all devEUI
+{
+  "name": "Query1_4_devEUI",
+  "collection": "main_data",
+  "find": {"devEUI":{"$exists":true}},
+  "projection": { "devEUI": 1 ,"_id": 0}
+}
+
+Query1.5: Get all servertimestampUTC 
+{
+  "name": "Query1_5_servertimestampUTC",
+  "collection": "main_data",
+  "find": {"servertimestampUTC":{"$exists":true}},
+  "projection": { "servertimestampUTC": 1,"_id": 0 }
+}
+
+Query1.6: servertimestampUTC IS NOT NULL
+{
+  "name": "Query1_6_servertimestampUTC_not_null",
+  "collection": "main_data",
+  "find": {"servertimestampUTC":{"$exists":true,"$ne":null}},
+  "projection": { "servertimestampUTC": 1,"_id": 0 }
+}
+
+Query1.7: data-node-timestampUTC IS NOT NULL  
+{
+  "name": "Query1_7_timestamp_not_null",
+  "collection": "main_data",
+  "find": { "data-node-timestampUTC":{"$exists":true, "$ne": null } },
+  "projection": { "data-node-timestampUTC": 1 ,"_id": 0}
+}
+
+Query1.8: data-CNSSRFDataTypeName IS NOT NULL 
+{
+  "name": "Query1_8_CNSSRFDataTypeName_not_null",
+  "collection": "main_data",
+  "find": { "data-CNSSRFDataTypeName":{"$exists":true, "$ne": null } },
+  "projection": { "data-CNSSRFDataTypeName": 1,"_id": 0 }
+}
+
+Query1.9: applicationName IS NOT NULL 
+{
+  "name": "Query1_9_applicationName_not_null",
+  "collection": "main_data",
+  "find": {"applicationName":{"$exists":true, "$ne": null } },
+  "projection": { "applicationName": 1 ,"_id": 0}
+}
+
+Query1.10: data-CNSSRFConfigMM3Hash32 IS NOT NULL 
+{
+  "name": "Query1_10_CNSSRFConfigMM3Hash32_not_null",
+  "collection": "main_data",
+  "find": { "data-CNSSRFConfigMM3Hash32":{"$exists":true, "$ne": null } },
+  "projection": { "data-CNSSRFConfigMM3Hash32": 1,"_id": 0}
+}
+
+Query1.11: devEUI IS NOT NULL 
+{
+  "name": "Query1_11_devEUI_not_null",
+  "collection": "main_data",
+  "find": { "devEUI":{"$exists":true,"$ne": null } },
+  "projection": { "devEUI": 1 ,"_id": 0}
+}
+
+
+Query2: SELECT * (all rows)
+{
+  "name": "Query2_all_rows",
+  "collection": "main_data",
+  "find": {},
+  "projection": {}
+}
+
+Query2.1: SELECT * where data-CNSSRFConfigMM3Hash32 is not null
+{
+  "name": "Query2_1_CNSSRFConfigMM3Hash32_not_null",
+  "collection": "main_data",
+  "find": { "data-CNSSRFConfigMM3Hash32": { "$exists":true,"$ne": null } },
+  "projection": {}
+}
+
+Query2.2: SELECT * where data-node-timestampUTC is not null
+{
+  "name": "Query2_2_timestamp_not_null",
+  "collection": "main_data",
+  "find": { "data-node-timestampUTC": { "$exists":true,"$ne": null } },
+  "projection": {}
+}
+
+Query2.3: SELECT * where data-CNSSRFDataTypeName is not null
+{
+  "name": "Query2_3_CNSSRFDataTypeName_not_null",
+  "collection": "main_data",
+  "find": { "data-CNSSRFDataTypeName": { "$exists":true,"$ne": null } },
+  "projection": {}
+}
+
+Query2.4: SELECT * where applicationName is not null
+{
+  "name": "Query2_4_applicationName_not_null",
+  "collection": "main_data",
+  "find": { "applicationName": { "$exists":true,"$ne": null } },
+  "projection": {}
+}
+
+Query2.5: SELECT * where devEUI is not null
+{
+  "name": "Query2_5_devEUI_not_null",
+  "collection": "main_data",
+  "find": { "devEUI": { "$exists":true,"$ne": null } },
+  "projection": {}
+}
+
+Query2.6: SELECT * where servertimestampUTC is not null
+{
+  "name": "Query2_6_servertimestampUTC_not_null",
+  "collection": "main_data",
+  "find": { "servertimestampUTC": { "$exists":true,"$ne": null } },
+  "projection": {}
+}
+
+Query3: Get distinct applicationName
+{
+  "name": "Query3_distinct_applicationName",
+  "collection": "main_data",
+  "distinct": "applicationName",
+  "query": {
+    "applicationName": { "$exists": true}
+  }
+}
+
+
+Query3.1: Get distinct data-CNSSRFConfigMM3Hash32
+{
+  "name": "Query3_1_distinct_CNSSRFConfigMM3Hash32",
+  "collection": "main_data",
+  "distinct": "data-CNSSRFConfigMM3Hash32",
+  "query": {
+    "data-CNSSRFConfigMM3Hash32": {"$exists": true}
+  }
+}
+
+Query3.2: Get distinct data-node-timestampUTC-HWINFO
+{
+  "name": "Query3_2_distinct_data_node_timestampUTC",
+  "collection": "main_data",
+  "distinct": "data-node-timestampUTC",
+  "query": {
+    "data-node-timestampUTC": {"$exists": true}
+  }
+}
+
+Query3.3: Get distinct servertimestampUTC
+{
+  "name": "Query3_3_distinct_servertimestampUTC",
+  "collection": "main_data",
+  "distinct": "servertimestampUTC",
+  "query": {
+    "servertimestampUTC": {"$exists": true}
+  }
+}
+
+Query3.4: Get distinct data-CNSSRFDataTypeName
+{
+  "name": "Query3_4_distinct_CNSSRFDataTypeName",
+  "collection": "main_data",
+  "distinct": "data-CNSSRFDataTypeName",
+  "query": {
+    "data-CNSSRFDataTypeName": {"$exists": true}
+  }
+}
+
+Query3.5: Get distinct devEUI
+{
+  "name": "Query3_5_distinct_devEUI",
+  "collection": "main_data",
+  "distinct": "devEUI",
+  "query": {
+    "devEUI": {"$exists": true}
+  }
+}
+
+
+Query4: Retrieve all distinct rows
+{
+  "name": "Query4_distinct_all_documents",
+  "collection": "main_data",
+  "aggregate": [
+    { "$group": { "_id": "$$ROOT" } }
+  ]
+}
+
+
+Query4.1: Distinct rows where applicationName is not null
+{
+  "name": "Query4_1_distinct_applicationName_not_null",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "applicationName": {"$exists": true, "$ne": null } } },
+    { "$group": { "_id": "applicationName" } }
+  ]
+}
+
+Query4.2: Distinct rows where devEUI is not null
+{
+  "name": "Query4_2_distinct_devEUI_not_null",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "devEUI": {"$exists": true,"$ne": null } } },
+    { "$group": { "_id": "devEUI" } }
+  ]
+}
+
+Query4.3: Distinct rows where data-CNSSRFConfigMM3Hash32 is not null
+{
+  "name": "Query4_3_distinct_CNSSRFConfigMM3Hash32_not_null",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-CNSSRFConfigMM3Hash32": { "$exists": true,"$ne": null } } },
+    { "$group": { "_id": "$data-CNSSRFConfigMM3Hash32" } }
+  ]
+}
+
+Query4.4: Distinct rows where data-CNSSRFDataTypeName is not null
+{
+  "name": "Query4_4_distinct_CNSSRFDataTypeName_not_null",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-CNSSRFDataTypeName": { "$exists": true,"$ne": null } } },
+    { "$group": { "_id": "$data-CNSSRFDataTypeName" } }
+  ]
+}
+
+Query4.5: Distinct rows where data-node-timestampUTC is not null
+{
+  "name": "Query4_5_distinct_data_node_timestampUTC_not_null",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-node-timestampUTC": { "$exists": true,"$ne": null } } },
+    { "$group": { "_id": "$data-node-timestampUTC" } }
+  ]
+}
+
+Query4.6: Distinct rows where data-node-timestampUTC is not null
+{
+  "name": "Query4_6_distinct_servertimestampUTC_not_null",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "servertimestampUTC": { "$exists": true,"$ne": null } } },
+    { "$group": { "_id": "servertimestampUTC" } }
+  ]
+}
+
+
+Query5: Group by data-node-timestampUTC -HWINFO
+{
+  "name": "Query5_groupby_data_node_timestampUTC",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-node-timestampUTC": { "$exists": true } } },
+    { "$group": { "_id": "$data-node-timestampUTC" } }
+  ]
+}
+
+
+
+Query5.1: Group by data-CNSSRFConfigMM3Hash32
+{
+  "name": "Query5_1_groupby_CNSSRFConfigMM3Hash32",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-CNSSRFConfigMM3Hash32": { "$exists": true } } },
+    { "$group": { "_id": "$data-CNSSRFConfigMM3Hash32" } }
+  ]
+}
+
+Query5.2: Group by servertimestampUTC
+{
+  "name": "Query5_2_groupby_servertimestampUTC",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "servertimestampUTC": { "$exists": true } } },
+    { "$group": { "_id": "$servertimestampUTC" } }
+  ]
+}
+
+Query5.3: Group by data-CNSSRFDataTypeName
+{
+  "name": "Query5_3_groupby_CNSSRFDataTypeName",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-CNSSRFDataTypeName": { "$exists": true } } },
+    { "$group": { "_id": "$data-CNSSRFDataTypeName" } }
+  ]
+}
+
+Query5.4: Group by applicationName
+{
+  "name": "Query5_4_groupby_applicationName",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "applicationName": { "$exists": true } } },
+    { "$group": { "_id": "$applicationName" } }
+  ]
+}
+
+
+Query5.5: Group by devEUI
+{
+  "name": "Query5_5_groupby_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "devEUI": { "$exists": true } } },
+    { "$group": { "_id": "$devEUI" } }
+  ]
+}
+
+Query6:  data-node-timestampUTC --Query6-6.5 same us query5-5.5
+{
+  "name": "Query6_distinct_data_node_timestampUTC",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-node-timestampUTC": { "$exists": true } } },
+    { "$group": { "_id": "$data-node-timestampUTC" } }
+  ]
+}
+
+Query6.1:  data-CNSSRFConfigMM3Hash32
+{
+  "name": "Query6_1_distinct_CNSSRFConfigMM3Hash32",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-CNSSRFConfigMM3Hash32": { "$exists": true } } },
+    { "$group": { "_id": "$data-CNSSRFConfigMM3Hash32" } }
+  ]
+}
+
+Query6.2:  servertimestampUTC
+{
+  "name": "Query6_2_distinct_servertimestampUTC",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "servertimestampUTC": { "$exists": true } } },
+    { "$group": { "_id": "$servertimestampUTC" } }
+  ]
+}
+
+Query6.3:  data-CNSSRFDataTypeName
+{
+  "name": "Query6_3_distinct_CNSSRFDataTypeName",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-CNSSRFDataTypeName": { "$exists": true } } },
+    { "$group": { "_id": "$data-CNSSRFDataTypeName" } }
+  ]
+}
+
+Query6.4:  applicationName
+{
+  "name": "Query6_4_distinct_applicationName",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "applicationName": { "$exists": true } } },
+    { "$group": { "_id": "$applicationName" } }
+  ]
+}
+
+Query6.5:  devEUI
+{
+  "name": "Query6_5_distinct_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "devEUI": { "$exists": true } } },
+    { "$group": { "_id": "$devEUI" } }
+  ]
+}
+
+
+Query7: Average data-temperature & Count per collection
+
+{
+  "name": "Query7_avg_data-temperature",
+  "collection": "main_data",
+  "aggregate": [
+
+    { "$match": { "data-temperature": { "$exists": true } } },
+      {"$group": {
+        "_id": null,
+        "AverageBatteryVoltage": { "$avg": { "$toDouble": "$data-temperature" } },
+        "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["$devEUI",null]},1,0]} }}
+      }
+    
+  ]
+}
+
+
+
+Query7.1: Average data-node-batteryVoltage & Count-HWINFO
+{
+  "name": "Query7_1_avg_data_node_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "data-node-batteryVoltage": { "$exists": true } } },
+    {
+      "$group": {
+        "_id": null,
+        "AverageBatteryVoltage": { "$avg": { "$toDouble": "$data-node-batteryVoltage" } },
+        "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["$devEUI",null]},1,0
+        ]} }
+      }
+    }
+  ]
+}
+
+Query7.2: Average applicationID & Count
+
+{
+  "name": "Query7_2_avg_applicationID",
+  "collection": "main_data",
+  "aggregate": [
+    { "$match": { "applicationID": { "$exists": true } } },
+    {
+      "$group": {
+        "_id": null,
+        "AverageApplicationID": { "$avg": { "$toDouble": "$applicationID" } },
+        "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["$devEUI",null]},1,0
+        ]} }
+      }
+    }
+  ]
+}
+
+
+Query8: Average data-temperature per devEUI 
+{
+  "name": "Query8_avg_data-temperature_by_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "data-temperature": { "$exists": true }
+      }
+    },
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "AverageTemperature": { "$avg": { "$toDouble": "$data-temperature" } },
+        "DeviceIdentifierCOUNT": {
+          "$sum": {
+            "$cond": [
+              { "$ne": ["$devEUI", null] },
+              1,
+              0
+            ]
+          }
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "AverageTemperature": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+
+Query8.1: Average data-node-batteryVoltage per devEUI
+{
+  "name":"Query8_1_avg_data_node_batteryVoltage_by_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+      {
+        "$match": {
+          "data-node-batteryVoltage": { "$exists": true }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$devEUI",
+          "AverageBatteryVoltage": { "$avg": { "$toDouble": "$data-node-batteryVoltage" } },
+          "DeviceIdentifierCOUNT": {
+            "$sum": {
+              "$cond": [
+                { "$ne": ["$devEUI", null] },
+                1,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$project": {
+          "DeviceIdentifier": "$_id",
+          "AverageBatteryVoltage": 1,
+          "DeviceIdentifierCOUNT": 1,
+          "_id": 0
+        }
+      }
+    ]
+}
+
+
+Query8.2: Average applicationID per devEUI
+{
+  "name":"Query8_2_avg_applicationID_by_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+      {
+        "$match": {
+          "applicationID": { "$exists": true }
+        }
+      },
+      {
+        "$group": {
+          "_id": "$devEUI",
+          "AverageApplicationID": { "$avg": { "$toDouble": "$applicationID" } },
+          "DeviceIdentifierCOUNT": {
+            "$sum": {
+              "$cond": [
+                { "$ne": ["$devEUI", null] },
+                1,
+                0
+              ]
+            }
+          }
+        }
+      },
+      {
+        "$project": {
+          "DeviceIdentifier": "$_id",
+          "AverageApplicationID": 1,
+          "DeviceIdentifierCOUNT": 1,
+          "_id": 0
+        }
+      }
+    ]
+}
+
+
+Query9: Sum data-temperature & Count per collection
+{
+  "name": "Query9_Sum_data_temperature",
+  "collection": "main_data",
+  "aggregate": [
+     {"$match": {"data-temperature": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": null,
+        "SumTemerature": { "$sum": { "$toDouble": "$data-temperature" } },
+        "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["$devEUI",null]},1,0]} }
+      }
+    }
+  ]
+}
+
+
+Query9.1: Sum data-node-batteryVoltage & Count
+{
+  "name": "Query9_1_data_node_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+     {"$match": {"data-node-batteryVoltage": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": null,
+        "SumBatteryVoltage": { "$sum": { "$toDouble": "$data-node-batteryVoltage" } },
+        "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["$devEUI",null]},1,0]} }
+      }
+    }
+  ]
+}
+
+
+
+Query9.2: sum applicationID & Count
+{
+  "name": "Query9_2_Sum_applicationID",
+  "collection": "main_data",
+  "aggregate": [
+     {"$match": {"applicationID": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": null,
+        "SumApplicationID": { "$sum": { "$toDouble": "$applicationID" } },
+        "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["$devEUI",null]},1,0]} }
+      }
+    }
+  ]
+}
+
+
+Query10: sum data-temperature per devEUI
+{
+  "name":"Query10_Sum_data-temperature_by_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {"$match": {"data-temperature": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "SumTemperature": { "$sum": { "$toDouble": "$data-temperature" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "SumTemperature": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+
+Query10.1: Sum data-node-batteryVoltage per devEUI
+{
+  "name":"Query10_1_Sum_data_node_batteryVoltage_by_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {"$match": {"data-node-batteryVoltage": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "SumBatteryVoltage": { "$sum": { "$toDouble": "$data-node-batteryVoltage" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "SumBatteryVoltage": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+
+Query10.2: sum applicationID per devEUI
+{
+  "name":"Query10_2_Sum_applicationID_by_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+     {"$match": {"applicationID": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "SumApplicationID": { "$sum": { "$toDouble": "$applicationID" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "SumApplicationID": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+
+Query11: MIN data-temperature overall
+{
+  "name": "Query11_min_data_temperature",
+  "collection": "main_data",
+  "aggregate": [
+    {
+        "$match": { "data-temperature": { "$exists": true }}},
+      {
+        "$group": {
+          "_id": null,
+          "MinTemperature": { "$min": { "$toDouble": "$data-temperature" } },
+          "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["devEUI",null]}, 1,0]} }
+        }
+      }
+    ]
+  }
+
+
+Query11.1: MIN data-node-batteryVoltage overall
+{
+  "name": "Query11_1_min_data_node_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+    {"$match": {"data-node-batteryVoltage": { "$exists": true }}},
+      {
+        "$group": {
+          "_id": null,
+          "MinBatteryVoltage": { "$min": { "$toDouble": "$data-node-batteryVoltage" } },
+          "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["devEUI",null]}, 1,0]} }
+        }
+      }
+    ]
+  }
+
+Query11.2: MIN applicationID overall
+{
+  "name": "Query11_2_min_applicationID",
+  "collection": "main_data",
+    "aggregate": [
+      {"$match": {"applicationID": { "$exists": true }}},
+        {
+          "$group": {
+            "_id": null,
+            "MinApplicationID": { "$min": { "$toDouble": "$applicationID" } },
+            "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["devEUI",null]},1,0]} }
+          }
+        }
+      ]
+    }
+
+Query12: MIN per devEUI for data-temperature
+{
+  "name": "Query12_min_data_temperature_per_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {"$match": {"data-temperature": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "MinTemperature": { "$min": { "$toDouble": "$data-temperature" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "MinTemperature": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+
+Query12.1: MIN per devEUI for data-node-batteryVoltage
+{
+  "name": "Query12_1_min_data_node_batteryVoltage_per_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {"$match": {"data-node-batteryVoltage": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "MinBatteryVoltage": { "$min": { "$toDouble": "$data-node-batteryVoltage" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "MinBatteryVoltage": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+
+
+Query12.2: MIN per devEUI for applicationID
+{
+  "name": "Query12_2_min_applicationID_per_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {"$match": {"applicationID": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "MinApplicationID": { "$min": { "$toDouble": "$applicationID" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "MinApplicationID": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+
+Query13: MAX data-temperature overall
+{
+  "name": "Query13_max_data_temperature",
+  "collection": "main_data",
+  "aggregate": [
+      {"$match": {"data-temperature": { "$exists": true }}},
+      {
+        "$group": {
+          "_id": null,
+          "MaxTemperature": { "$max": { "$toDouble": "$data-temperature" } },
+          "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["devEUI",null]},1,0]} }
+        }
+      }
+    ]
+  }
+
+Query13.1: MAX data-node-batteryVoltage overall
+{
+  "name": "Query13_1_max_data_node_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+      {"$match": {"data-node-batteryVoltage": { "$exists": true }}},
+      {
+        "$group": {
+          "_id": null,
+          "MaxBatteryVoltagee": { "$max": { "$toDouble": "$data-node-batteryVoltage" } },
+          "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["devEUI",null]},1,0]} }
+        }
+      }
+    ]
+  }
+
+Query13.2: MAX applicationID overall
+{
+  "name": "Query13_2_max_applicationID",
+  "collection": "main_data",
+  "aggregate": [
+      {"$match": {"applicationID": { "$exists": true }}},
+      {
+        "$group": {
+          "_id": null,
+          "MaxApplicationID": { "$max": { "$toDouble": "$applicationID" } },
+          "DeviceIdentifierCOUNT": { "$sum": {"$cond":[{"$ne":["devEUI",null]},1,0]} }
+        }
+      }
+    ]
+  }
+
+Query14: MAX data-temperature per devEUI
+{
+  "name": "Query14_max_data_temperature_per_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {"$match": {"data-temperature": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "MaxTemperature": { "$max": { "$toDouble": "$data-temperature" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "MaxTemperature": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+Query14.1: MAX data-node-batteryVoltage per devEUI
+{
+  "name": "Query14_1_max_data_node_batteryVoltage_per_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {"$match": {"data-node-batteryVoltage": { "$exists": true }}},
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "MaxBatteryVoltage": { "$max": { "$toDouble": "$data-node-batteryVoltage" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "MaxBatteryVoltage": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+Query14.2: MAX applicationID per devEUI
+{
+  "name": "Query14_2_max_applicationID_per_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    {
+        "$match": {
+          "applicationID": { "$exists": true }
+        }
+      },
+    {
+      "$group": {
+        "_id": "$devEUI",
+        "MaxApplicationID": { "$max": { "$toDouble": "$applicationID" } },
+        "DeviceIdentifierCOUNT": { 
+          "$sum": { "$cond": [ { "$ne": [ "$devEUI", null ] }, 1, 0 ] } 
+        }
+      }
+    },
+    {
+      "$project": {
+        "DeviceIdentifier": "$_id",
+        "MaxApplicationID": 1,
+        "DeviceIdentifierCOUNT": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+Query15: CAST not null value  (toDouble same as float PostgreSQL)
+{
+  "name": "Query15_data-temperature_not_null",
+  "collection": "main_data",
+  "find": {
+    "$and": [
+      { "data-temperature": { "$exists": true } },
+      { "$expr": { "$ne": [ { "$toDouble": "$data-temperature" }, null ] } }
+    ]
+  },
+  "projection": { "data-temperature": 1, "_id": 0 }
+}
+
+Query15.1: CAST not null value  (toDouble same as float PostgreSQL)
+{
+  "name": "Query15_1_data_node_batteryVoltage_not_null",
+  "collection": "main_data",
+  "find": {
+    "$and": [
+      { "data-node-batteryVoltage": { "$exists": true } },
+    {"$expr": { "$ne": [{ "$toDouble": "$data-node-batteryVoltage" }, null]} }
+    ]
+  },
+  "projection": { "data-node-batteryVoltage": 1,"_id": 0 }
+}
+
+Query15.2: CAST not null value  (toDouble same as float PostgreSQL)
+{
+  "name": "Query15_2_applicationID_not_null",
+  "collection": "main_data",
+  "find": {
+    "$and": [
+      { "applicationID": { "$exists": true } },
+    {"$expr": { "$ne": [{ "$toDouble": "$applicationID" }, null] }}
+    ]
+  },
+  "projection": { "applicationID": 1,"_id": 0 }
+}
+
+Query16: CAST with group
+{
+  "name": "Query16_groupby_data_temperature",
+  "collection": "main_data",
+  "aggregate": [
+  {
+    "$match": {
+      "data-temperature": { "$exists": true }
+    }
+  },
+  {
+    "$match": {
+      "$expr": { "$ne": [ { "$toDouble": "$data-temperature" }, null ] }
+    }
+  },
+  {
+    "$group": {
+      "_id": "$data-temperature"
+    }
+  }
+]
+}
+
+Query16.1: CAST with group 
+{
+  "name": "Query16_1_groupby_data_node_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+      {
+      "$match": {
+        "data-node-batteryVoltage": { "$exists": true }
+      }
+    },
+    {
+      "$match": {
+        "$expr": { "$ne": [{ "$toDouble": "$data-node-batteryVoltage" }, null] }
+      }
+    },
+    {
+      "$group": {
+        "_id": "$data-node-batteryVoltage"
+      }
+    }
+  ]
+}
+
+Query16.2: CAST with group
+{
+  "name": "Query16_2_groupby_applicationID",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "applicationID": { "$exists": true }
+      }
+    },
+    {
+      "$match": {
+        "$expr": { "$ne": [{ "$toDouble": "$applicationID" }, null] }
+      }
+    },
+    {
+      "$group": {
+        "_id": "$applicationID"
+      }
+    }
+  ]
+}
+
+Query17: Join json_montoldre_row of applicationID with itself (self JOIN)--It run so long ,I will check out later what was the reason behind it.
+{
+  "name": "Query17_self_join_applicationid",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$lookup": {
+        "from": "main_data",
+        "localField": "applicationID",
+        "foreignField": "applicationID",
+        "as": "matched"
+      }
+    },
+    {
+      "$unwind": "$matched"
+    },
+    {
+      "$project": {
+        "applicationid": 1,
+        "devEUI": 1,
+        "_id": 0
+      }
+    }
+  ]
+}
+
+
+Query17.1: Same as Query17 with LIMIT 1000
+{
+  "name": "Query17_1_self_join_applicationid",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$lookup": {
+        "from": "main_data",
+        "localField": "applicationID",
+        "foreignField": "applicationID",
+        "as": "matched"
+      }
+    },
+    {
+      "$unwind": "$matched"
+    },
+    {
+      "$project": {
+        "applicationID": 1,
+        "devEUI": 1,
+        "_id": 0
+      }
+    },
+    {
+      "$limit": 1000
+    }
+  ]
+}
+
+
+Query17.2: Split json_montoldre_row into two based on even/odd application_id and combine by devEUI
+{
+  "name": "Query17_2_even_odd_left_inner_join_on_devEUI",
+  "collection": "main_data",
+  "aggregate": [
+    // 1️ Convert applicationID to long for modulo
+    {
+      "$addFields": {
+        "applicationID_long": { "$toLong": "$applicationID" }
+      }
+    },
+    // 2️ Keep only even applicationID (like p1)
+    {
+      "$match": {
+        "$expr": { "$eq": [ { "$mod": ["$applicationID_long", 2] }, 0 ] }
+      }
+    },
+    // 3️ LEFT JOIN: join with odd applicationID on devEUI
+    {
+      "$lookup": {
+        "from": "main_data",
+        "let": { "dev": "$devEUI" },
+        "pipeline": [
+          { "$addFields": { "applicationID_long": { "$toLong": "$applicationID" } } },
+          {
+            "$match": {
+              "$expr": {
+                "$and": [
+                  { "$eq": ["$devEUI", "$$dev"] },
+                  { "$eq": [ { "$mod": ["$applicationID_long", 2] }, 1 ] }
+                ]
+              }
+            }
+          }
+        ],
+        "as": "matched_odd"
+      }
+    },
+    // 4️  LEFT JOIN behavior: keep all even docs, even if no match
+    {
+      "$unwind": {
+        "path": "$matched_odd",
+        "preserveNullAndEmptyArrays": true
+      }
+    },
+    // 5️ INNER JOIN simulation: only docs with matched odd applicationID
+    {
+      "$lookup": {
+        "from": "main_data",
+        "let": { "dev": "$devEUI" },
+        "pipeline": [
+          { "$addFields": { "applicationID_long": { "$toLong": "$applicationID" } } },
+          {
+            "$match": {
+              "$expr": {
+                "$and": [
+                  { "$eq": ["$devEUI", "$$dev"] },
+                  { "$eq": [ { "$mod": ["$applicationID_long", 2] }, 1 ] }
+                ]
+              }
+            }
+          }
+        ],
+        "as": "inner_matched"
+      }
+    },
+    { "$unwind": "$inner_matched" },  // INNER JOIN: only keep docs with match
+    // 6️ Project final fields
+    {
+      "$project": {
+        "applicationID": 1,
+        "devEUI": 1,
+        "matched_odd_applicationID": "$matched_odd.applicationID",
+        "inner_matched_applicationID": "$inner_matched.applicationID",
+        "_id": 0
+      }
+    },
+    // 7️ Limit output
+    { "$limit": 1000 }
+  ]
+}
+
+
+
+
+Query18: Addition of 5 to data-temperature
+{
+  "name": "Query18_add_temperature",
+  "collection": "main_data",
+  "aggregate": [
+     {
+      "$match": {
+        "data-temperature": { "$exists": true }
+      }
+    },  
+    {
+      "$project": {
+        "temperature": "$data-temperature",
+        "temperaturePlusFive": { "$add": [{ "$toDouble": "$data-temperature" }, 5] }
+      }
+    }
+  ]
+}
+
+Query18.1: Addition of 5 to data-node-batteryVoltage
+{
+  "name": "Query18_1_add_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "data-node-batteryVoltage": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "batteryVoltage": "$data-node-batteryVoltage",
+        "batteryVoltagePlusFive": { "$add": [{ "$toDouble": "$data-node-batteryVoltage" }, 5] }
+      }
+    }
+  ]
+}
+
+Query18.2: Addition of 5 to applicationID
+{
+  "name": "Query18_2_add_applicationID",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "applicationID": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "applicationID": "$applicationID",
+        "applicationIDPlusFive": { "$add": [{ "$toDouble": "$applicationID" }, 5] }
+      }
+    }
+  ]
+}
+
+Query19: Subtraction of 5 from data-temperature
+{
+  "name": "Query19_subtract_temperature",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "data-temperature": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "temperature": "$data-temperature",
+        "temperatureMinusFive": { "$subtract": [{ "$toDouble": "$data-temperature" }, 5] }
+      }
+    }
+  ]
+}
+
+Query19.1: Subtraction of 5 from data-node-batteryVoltage
+{
+  "name": "Query19_1_subtract_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "data-node-batteryVoltage": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "batteryVoltage": "$data-node-batteryVoltage",
+        "batteryVoltageMinusFive": { "$subtract": [{ "$toDouble": "$data-node-batteryVoltage" }, 5] }
+      }
+    }
+  ]
+}
+
+Query19.2: Subtraction of 5 from applicationID
+{
+  "name": "Query19_2_subtract_applicationID",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "applicationID": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "applicationID": "$applicationID",
+        "applicationIDMinusFive": { "$subtract": [{ "$toDouble": "$applicationID" }, 5] }
+      }
+    }
+  ]
+}
+
+Query20: Multiplication of data-temperature by 5
+{
+  "name": "Query20_multiply_temperature",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "data-temperature": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "temperature": "$data-temperature",
+        "temperatureMultiplyFive": { "$multiply": [{ "$toDouble": "$data-temperature" }, 5] }
+      }
+    }
+  ]
+}
+
+Query20.1: Multiplication of data-node-batteryVoltage by 5
+{
+  "name": "Query20_1_multiply_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "data-node-batteryVoltage": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "batteryVoltage": "$data-node-batteryVoltage",
+        "batteryVoltageMultiplyFive": { "$multiply": [{ "$toDouble": "$data-node-batteryVoltage" }, 5] }
+      }
+    }
+  ]
+}
+
+Query20.2: Multiplication of applicationID by 5
+{
+  "name": "Query20_2_multiply_applicationID",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "applicationID": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "applicationID": "$applicationID",
+        "applicationIDMultiplyFive": { "$multiply": [{ "$toDouble": "$applicationID" }, 5] }
+      }
+    }
+  ]
+}
+
+Query21: Division of data-temperature by 5
+{
+  "name": "Query21_divide_temperature",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "data-temperature": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "temperature": "$data-temperature",
+        "temperatureDivideFive": { "$divide": [{ "$toDouble": "$data-temperature" }, 5] }
+      }
+    }
+  ]
+}
+
+Query21.1: Division of data-node-batteryVoltage by 5
+{
+  "name": "Query21_1_divide_batteryVoltage",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "data-node-batteryVoltage": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "batteryVoltage": "$data-node-batteryVoltage",
+        "batteryVoltageDivideFive": { "$divide": [{ "$toDouble": "$data-node-batteryVoltage" }, 5] }
+      }
+    }
+  ]
+}
+
+Query21.2: Division of applicationID by 5
+{
+  "name": "Query21_2_divide_applicationID",
+  "collection": "main_data",
+  "aggregate": [
+    {
+      "$match": {
+        "applicationID": { "$exists": true }
+      }
+    }, 
+    {
+      "$project": {
+        "applicationID": "$applicationID",
+        "applicationIDDivideFive": { "$divide": [{ "$toDouble": "$applicationID" }, 5] }
+      }
+    }
+  ]
+}

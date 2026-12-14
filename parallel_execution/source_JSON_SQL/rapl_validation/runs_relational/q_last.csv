@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,total_energy_consumption_memory_plus_cpu,Type
+"-- Query4.1: Retrieve all rows where applicationName is not null-HWINFO
+--pgAdmin ,Total rows: 2235825
+SELECT DISTINCT *
+FROM public.relational_json_table_montoldre
+WHERE applicationname IS NOT NULL",2026-12-06 23:54:13,22.62,13347.81,2026-12-06 23:52:21.115673,2026-12-06 23:54:13.062101,111.95,1139.30,547.21,1686.50,Query

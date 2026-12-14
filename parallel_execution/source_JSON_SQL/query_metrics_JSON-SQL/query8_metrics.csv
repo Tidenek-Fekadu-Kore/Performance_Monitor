@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'data-temperature' AS temperature, 
+       AVG((data ->> 'data-temperature')::float) AS AverageTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",2025-01-27 11:16:50,9.40,11370.56,2025-01-27 11:16:43.259079,2025-01-27 11:16:50.306614,7.05,29.82,29.35,Query

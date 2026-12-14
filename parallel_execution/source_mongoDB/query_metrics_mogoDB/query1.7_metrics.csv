@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query1_7_timestamp_not_null', 'collection': 'main_data', 'find': {'data-node-timestampUTC': {'$exists': True, '$ne': None}}, 'projection': {'data-node-timestampUTC': 1, '_id': 0}}",2025-12-25 13:54:19,31.37,11765.42,2025-12-25 13:53:49.911967,2025-12-25 13:54:19.942623,30.03,423.91,129.39

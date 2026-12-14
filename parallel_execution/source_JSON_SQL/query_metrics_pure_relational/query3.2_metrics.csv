@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query3.2: Get distinct data-node-timestampUTC
+--pgAdmin ,Total rows: 
+SELECT DISTINCT data_node_timestamputc                                             
+FROM public.relational_json_table_montoldre",2025-08-13 12:18:41,19.82,11099.22,2025-08-13 12:18:40.455200,2025-08-13 12:18:41.275419,0.82,7.32,3.33,Query

@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query2_all_rows', 'collection': 'main_data', 'find': {}, 'projection': {}}",2025-12-25 14:03:41,18.96,11530.66,2025-12-25 14:03:15.162346,2025-12-25 14:03:41.207129,26.04,222.24,109.98

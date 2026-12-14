@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query21_1_divide_batteryVoltage', 'collection': 'main_data', 'aggregate': [{'$match': {'data-node-batteryVoltage': {'$exists': True}}}, {'$project': {'batteryVoltage': '$data-node-batteryVoltage', 'batteryVoltageDivideFive': {'$divide': [{'$toDouble': '$data-node-batteryVoltage'}, 5]}}}]}",2025-12-24 16:42:31,9.89,9300.20,2025-12-24 16:42:03.948210,2025-12-24 16:42:31.813493,27.87,123.98,94.90

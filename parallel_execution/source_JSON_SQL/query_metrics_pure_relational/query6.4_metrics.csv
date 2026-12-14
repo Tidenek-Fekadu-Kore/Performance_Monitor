@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query6.4: Retrieve all distinct rows of applicationName 
+--pgAdmin ,Total rows: 1
+SELECT  applicationname AS applicationName
+FROM public.relational_json_table_montoldre
+GROUP BY applicationName",2025-08-13 10:41:40,26.18,12073.57,2025-08-13 10:41:39.365518,2025-08-13 10:41:40.195873,0.83,9.78,3.67,Query

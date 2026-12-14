@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query1.4:Get all deveui values from montoldre 
+--pgAdmin ,Total rows: 
+SELECT  deveui
+FROM public.relational_json_table_montoldre",2025-08-06 11:00:09,13.36,13306.73,2025-08-06 11:00:08.863150,2025-08-06 11:00:09.778977,0.92,5.51,4.46,Query

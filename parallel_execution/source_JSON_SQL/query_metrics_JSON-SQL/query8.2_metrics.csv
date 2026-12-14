@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'applicationID' AS applicationID,    
+       AVG((data ->> 'applicationID')::float) AS AverageapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",2025-01-27 11:28:32,9.95,10735.34,2025-01-27 11:28:26.078143,2025-01-27 11:28:32.932322,6.85,30.69,26.95,Query

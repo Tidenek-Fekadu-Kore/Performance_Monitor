@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query8.2: Calculate the average applicationID  
+SELECT  deveui AS DeviceIdentifier, 
+       AVG((applicationid)::float) AS AverageapplicationID,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-12 16:14:39,21.27,11786.30,2025-08-12 16:14:39.105153,2025-08-12 16:14:39.604485,0.50,4.78,2.16,Query

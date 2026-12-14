@@ -1,0 +1,2 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory
+"{'name': 'Query1_5_servertimestampUTC', 'collection': 'main_data', 'find': {'servertimestampUTC': {'$exists': True}}, 'projection': {'servertimestampUTC': 1, '_id': 0}}",2025-12-25 13:51:43,19.05,11392.61,2025-12-25 13:51:15.398237,2025-12-25 13:51:43.119656,27.72,237.65,115.66

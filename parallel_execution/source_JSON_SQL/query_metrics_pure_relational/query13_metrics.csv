@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query13: Calculate the MAX of data-temperature  
+SELECT 
+       MAX( data_temperature) AS maxTemperature
+FROM public.relational_json_table_montoldre",2025-08-18 10:24:11,26.75,11726.20,2025-08-18 10:24:11.303189,2025-08-18 10:24:11.661237,0.36,4.31,1.54,Query

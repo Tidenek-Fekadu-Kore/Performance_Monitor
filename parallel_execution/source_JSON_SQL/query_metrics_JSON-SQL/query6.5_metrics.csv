@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'devEUI' AS DeviceIdentifier
+FROM connecsens.json_montoldre_row
+GROUP BY DeviceIdentifier",2025-01-27 11:09:34,6.36,10726.39,2025-01-27 11:09:32.893592,2025-01-27 11:09:34.419392,1.53,4.37,5.99,Query

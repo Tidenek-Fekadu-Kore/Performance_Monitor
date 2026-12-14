@@ -1,0 +1,277 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type,Input_Rows,Output_Rows,Total_Energy,Power_Consumption,Energy_Consumption_Group,,
+"SELECT data ->> 'data-node-timestampUTC'
+FROM connecsens.json_montoldre_row",1/24/2025 16:04,2.24,9789.63,04:44.2,04:45.9,1.7,1.72,6.11,SELECT,2235825,2235825,1.72,1.011764706,Low,,
+"SELECT data ->> 'data-CNSSRFDataTypeName'
+FROM connecsens.json_montoldre_row",1/24/2025 16:05,3.12,9573.24,05:45.0,05:46.2,1.23,1.73,4.32,SELECT,2235825,2235825,1.73,1.406504065,Low,,
+"SELECT data ->> 'applicationName'
+FROM connecsens.json_montoldre_row",1/24/2025 16:08,3.2,9936.93,08:15.1,08:16.3,1.2,1.72,4.36,SELECT,2235825,2235825,1.72,1.433333333,Low,,
+"SELECT data ->> 'data-CNSSRFConfigMM3Hash32'
+FROM connecsens.json_montoldre_row",1/24/2025 16:09,4.97,9912.5,09:39.3,09:40.5,1.22,2.74,4.44,SELECT,2235825,2235825,2.74,2.245901639,Medium,,
+"SELECT data ->> 'devEUI'
+FROM connecsens.json_montoldre_row",1/24/2025 16:11,3.93,9883.66,11:20.4,11:21.5,1.19,2.11,4.31,SELECT,2235825,2235825,2.11,1.773109244,Low,,
+"SELECT data ->> 'servertimestampUTC'
+FROM connecsens.json_montoldre_row",1/24/2025 16:12,3.93,10022.02,12:52.0,12:53.2,1.29,2.28,4.73,SELECT,2235825,2235825,2.28,1.76744186,Low,,
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-node-timestampUTC' IS NOT NULL",1/24/2025 16:20,4.84,11312.77,19:31.7,20:09.8,38.09,83.04,157.82,SELECT * WHERE,2235825,2225771,83.04,2.180099764,Medium,,
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFDataTypeName' IS NOT NULL",1/24/2025 16:22,4.86,11408.96,21:32.9,22:11.2,38.24,83.57,159.76,SELECT * WHERE,2235825,2225872,83.57,2.18540795,Medium,,
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'applicationName' IS NOT NULL",1/24/2025 16:27,6.11,11613.68,26:38.9,27:17.2,38.31,105.41,162.93,SELECT * WHERE,2235825,2235825,105.41,2.751500914,Medium,,
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFConfigMM3Hash32' IS NOT NULL",1/24/2025 16:17,5.48,11273.09,17:05.2,17:44.6,39.38,97.01,162.56,SELECT * WHERE,2235825,2225872,97.01,2.463433215,Medium,,
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'devEUI' IS NOT NULL",1/24/2025 16:29,5.18,11438.45,28:40.0,29:18.2,38.2,88.97,160,SELECT * WHERE,2235825,2235825,88.97,2.329057592,Medium,,
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'servertimestampUTC' IS NOT NULL",3/6/2025 13:44,15.9,13191.84,43:42.9,44:24.2,41.34,295.8,199.7,SELECT * WHERE,2235825,2235825,295.8,7.155297533,High,,
+"--Query1.7
+SELECT data ->> 'data-node-timestampUTC'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-node-timestampUTC' IS NOT NULL",3/6/2025 14:05,15.96,12247.77,05:13.0,05:14.7,1.67,12.02,7.5,SELECT  WHERE ,2235825,2225771,12.02,7.19760479,High,,
+"--Query1.8
+SELECT data ->> 'data-CNSSRFDataTypeName'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFDataTypeName' IS NOT NULL",3/6/2025 14:07,7.96,12234.06,07:05.3,07:06.8,1.47,5.26,6.58,SELECT  WHERE ,2235825,2235654,5.26,3.578231293,Medium,,
+"--Query1.9
+SELECT data ->> 'applicationName'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'applicationName' IS NOT NULL",3/6/2025 14:08,8.29,12374.14,08:21.1,08:22.5,1.36,5.08,6.17,SELECT  WHERE ,2235825,2235825,5.08,3.735294118,Medium,,
+"--Query1.10
+SELECT data ->> 'data-CNSSRFConfigMM3Hash32'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFConfigMM3Hash32' IS NOT NULL",3/6/2025 14:10,8.34,12672.67,10:17.6,10:19.1,1.53,5.75,7.11,SELECT  WHERE ,2235825,2225872,5.75,3.758169935,Medium,,
+"--Query1.11
+SELECT data ->> 'devEUI'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'devEUI' IS NOT NULL",3/6/2025 14:11,14.8,12673.49,11:31.1,11:32.5,1.41,9.37,6.53,SELECT  WHERE ,2235825,2272722,9.37,6.645390071,High,,
+"SELECT data ->> 'servertimestampUTC'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'servertimestampUTC' IS NOT NULL",1/28/2025 17:07,2.47,10920.98,07:23.3,07:24.8,1.46,1.63,5.86,SELECT  WHERE ,2235825,2235825,1.63,1.116438356,Low,,
+"SELECT DISTINCT data ->> 'data-node-timestampUTC' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:37,9.8,9587.84,37:51.7,37:53.3,1.64,7.21,5.74,SELECT DISTINCT ,2235825,119166,7.21,4.396341463,Medium,,
+"SELECT DISTINCT data ->> 'data-CNSSRFDataTypeName' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:42,3.88,9318.69,42:34.5,42:35.7,1.21,2.11,4.12,SELECT DISTINCT ,2235825,19,2.11,1.743801653,Low,,
+"SELECT DISTINCT data ->> 'applicationName' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:31,5.72,9677.35,31:19.5,31:20.7,1.18,3.03,4.17,SELECT DISTINCT ,2235825,1,3.03,2.56779661,Medium,,
+"SELECT DISTINCT data ->> 'data-CNSSRFConfigMM3Hash32' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:34,2.57,9718.82,34:16.2,34:17.5,1.26,1.45,4.48,SELECT DISTINCT ,2235825,50,1.45,1.150793651,Low,,
+"SELECT DISTINCT data ->> 'devEUI' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:43,5.02,9300.6,43:43.4,43:44.6,1.15,2.6,3.93,SELECT DISTINCT ,2235825,10,2.6,2.260869565,Medium,,
+"SELECT DISTINCT data ->> 'servertimestampUTC' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:40,5.2,9316.6,40:27.6,40:28.3,0.71,1.67,2.43,SELECT DISTINCT ,2235825,122098,1.67,2.352112676,Medium,,
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-node-timestampUTC' IS NOT NULL",1/24/2025 16:59,4.85,11049.31,58:44.4,59:57.3,72.92,159.28,295.08,SELECT DISTINCT * WHERE ,2235825,2225771,159.28,2.184311574,Medium,,
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFDataTypeName' IS NOT NULL",1/24/2025 16:57,4.87,10961.06,55:58.9,57:12.8,73.95,162.21,296.84,SELECT DISTINCT * WHERE ,2235825,2235654,162.21,2.193509128,Medium,,
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'applicationName' IS NOT NULL",1/24/2025 16:48,4.72,11065.9,47:32.4,48:45.9,73.48,155.93,297.77,SELECT DISTINCT * WHERE ,2235825,2235825,155.93,2.122074034,Medium,,
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFConfigMM3Hash3' IS NOT NULL",1/24/2025 16:55,3.11,9348.21,54:58.0,55:00.5,2.55,3.57,8.74,SELECT DISTINCT * WHERE ,2235825,2225872,3.57,1.4,Low,,
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'devEUI' IS NOT NULL",1/24/2025 16:51,4.75,11058.32,50:12.9,51:26.0,73.12,156.13,296.11,SELECT DISTINCT * WHERE ,2235825,2235825,156.13,2.135257112,Medium,,
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'servertimestampUTC' IS NOT NULL",3/6/2025 13:44,15.9,13191.84,43:42.9,44:24.2,41.34,295.8,199.7,SELECT DISTINCT * WHERE ,2235825,2235825,295.8,7.155297533,High,,
+"SELECT data ->> 'data-node-timestampUTC' AS Timestamp
+FROM connecsens.json_montoldre_row
+GROUP BY Timestamp",1/24/2025 17:00,3.7,9298.89,00:52.2,00:53.8,1.58,2.64,5.39,SELECT  GROUP BY ,2235825,119166,2.64,1.670886076,Low,,
+"SELECT data ->> 'data-CNSSRFDataTypeName' AS measureName
+FROM connecsens.json_montoldre_row
+GROUP BY measureName",1/27/2025 10:54,4.33,11141,54:46.3,54:48.4,2.03,3.96,8.3,SELECT  GROUP BY ,2235825,19,3.96,1.950738916,Low,,
+"SELECT data ->> 'applicationName' AS applicationName
+FROM connecsens.json_montoldre_row
+GROUP BY applicationName",1/27/2025 10:57,4.19,10744.71,57:23.4,57:25.0,1.66,3.14,6.55,SELECT  GROUP BY ,2235825,1,3.14,1.891566265,Low,,
+"SELECT data ->> 'data-CNSSRFConfigMM3Hash32' AS CNSSRFConfigMM3Hash32
+FROM connecsens.json_montoldre_row
+GROUP BY CNSSRFConfigMM3Hash32",1/24/2025 17:01,3.32,9234.52,01:51.3,01:52.6,1.23,1.83,4.14,SELECT  GROUP BY ,2235825,50,1.83,1.487804878,Low,,
+"-- Query5.5: Retrieve all rows of 'devEUI' from  connecsens.json_montoldre_row
+--pgAdmin ,
+SELECT data ->> 'devEUI' AS DeviceIdentifier
+FROM connecsens.json_montoldre_row
+GROUP BY DeviceIdentifier",5/7/2025 20:45,13.42,13082.14,45:49.1,45:51.8,2.68,16.19,12.85,SELECT  GROUP BY ,2235825,10,16.19,6.041044776,High,,
+"SELECT data ->> 'servertimestampUTC' AS date
+FROM connecsens.json_montoldre_row
+GROUP BY date",1/24/2025 17:02,3.1,9422.61,02:52.2,02:52.9,0.71,0.99,2.44,SELECT  GROUP BY ,2235825,122098,0.99,1.394366197,Low,,
+"SELECT 
+       AVG((data ->> 'data-temperature')::float) AS AverageTemperature
+FROM connecsens.json_montoldre_row",1/27/2025 11:11,6.97,10757.71,11:03.8,11:04.5,0.65,2.05,2.58,SELECT AVG ,2235825,1,2.05,3.153846154,Medium,,
+"SELECT    
+       AVG((data ->> 'data-node-batteryVoltage')::float) AS AverageBatteryVoltage
+FROM connecsens.json_montoldre_row",1/27/2025 11:13,6.03,10878.98,13:52.7,13:53.5,0.88,2.38,3.5,SELECT AVG ,2235825,1,2.38,2.704545455,Medium,,
+"SELECT 
+       AVG((data ->> 'applicationID')::float) AS AverageApplicationID
+FROM 
+    connecsens.json_montoldre_row",1/27/2025 11:15,4.78,10702.78,15:01.8,15:02.6,0.79,1.69,3.08,SELECT AVG ,2235825,1,1.69,2.139240506,Medium,,
+"SELECT data ->> 'data-temperature' AS temperature, 
+       AVG((data ->> 'data-temperature')::float) AS AverageTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",1/27/2025 11:16,9.4,11370.56,16:43.3,16:50.3,7.05,29.82,29.35,SELECT AVG GROUP BY ,2235825,10,29.82,4.229787234,Medium,,
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       AVG((data ->> 'data-node-batteryVoltage')::float) AS AverageBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",1/27/2025 11:18,8.88,11347.33,18:34.8,18:42.9,8.09,32.31,33.6,SELECT AVG GROUP BY ,2235825,10,32.31,3.99381953,Medium,,
+"SELECT data ->> 'applicationID' AS applicationID,    
+       AVG((data ->> 'applicationID')::float) AS AverageapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",1/27/2025 11:28,9.95,10735.34,28:26.1,28:32.9,6.85,30.69,26.95,SELECT AVG GROUP BY ,2235825,10,30.69,4.480291971,Medium,,
+"SELECT 
+       SUM((data ->> 'data-temperature')::float) AS averageTemperature
+FROM connecsens.json_montoldre_row",1/28/2025 10:50,5.21,10839.81,50:10.9,50:12.4,1.42,3.34,5.65,SELECT SUM ,2235825,1,3.34,2.352112676,Medium,,
+"SELECT    
+       SUM((data ->> 'data-node-batteryVoltage')::float) AS averageBatteryVoltage
+FROM connecsens.json_montoldre_row
+-- Query9.2: Calculate the average 'applicationID' ' for each 'devEUI'",1/28/2025 10:51,8.1,10877.34,51:39.5,51:40.1,0.57,2.08,2.28,SELECT SUM ,2235825,1,2.08,3.649122807,Medium,,
+"SELECT  
+       SUM((data ->> 'applicationID')::float) AS sumApplicationID
+FROM connecsens.json_montoldre_row",1/28/2025 10:55,9.37,10576.09,55:00.8,55:01.3,0.52,2.2,2.02,SELECT SUM ,2235825,1,2.2,4.230769231,Medium,,
+"SELECT data ->> 'data-temperature' AS temperature, 
+       SUM((data ->> 'data-temperature')::float) AS sumOfTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",1/28/2025 10:57,9.3,10649.37,57:32.8,57:33.3,0.52,2.19,2.04,SELECT SUM GROUP BY ,2235825,10,2.19,4.211538462,Medium,,
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       SUM((data ->> 'data-node-batteryVoltage')::float) AS sumOfBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",1/28/2025 10:58,8.73,10682.85,58:30.3,58:31.0,0.68,2.68,2.67,SELECT SUM GROUP BY ,2235825,10,2.68,3.941176471,Medium,,
+"SELECT data ->> 'applicationID' AS applicationID,    
+       SUM((data ->> 'applicationID')::float) AS sumOfapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",1/28/2025 10:59,5,10657.33,59:32.1,59:32.7,0.67,1.51,2.62,SELECT SUM GROUP BY ,2235825,10,1.51,2.253731343,Medium,,
+"SELECT 
+       MIN(data ->> 'data-temperature') 
+FROM connecsens.json_montoldre_row",1/28/2025 13:37,2.7,11483.25,37:36.0,37:37.3,1.24,1.51,5.22,SELECT MIN ,2235825,1,1.51,1.217741935,Low,,
+"SELECT    
+       MIN(data ->> 'data-node-batteryVoltage') 
+FROM connecsens.json_montoldre_row",1/28/2025 13:38,5.93,11481.4,38:22.6,38:23.1,0.55,1.47,2.31,SELECT MIN ,2235825,1,1.47,2.672727273,Medium,,
+"SELECT 
+       MIN(data ->> 'applicationID') 
+FROM 
+    connecsens.json_montoldre_row",1/28/2025 13:39,5.7,11404.36,39:23.9,39:24.4,0.48,1.24,2.02,SELECT MIN ,2235825,1,1.24,2.583333333,Medium,,
+"SELECT data ->> 'data-temperature' AS temperature, 
+       MIN(data ->> 'data-temperature') AS minTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",1/28/2025 13:40,8.5,11900.56,40:47.2,40:54.9,7.69,29.41,33.5,SELECT MIN GROUP BY ,2235825,10,29.41,3.824447334,Medium,,
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       MIN(data ->> 'data-node-batteryVoltage') AS minBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",1/28/2025 13:42,8.03,11863.76,42:27.4,42:35.2,7.79,28.15,33.86,SELECT MIN GROUP BY ,2235825,10,28.15,3.613607189,Medium,,
+"SELECT data ->> 'applicationID' AS applicationID,    
+       MIN(data ->> 'applicationID') AS minapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",1/28/2025 13:44,6.3,11895.37,44:10.5,44:21.1,10.6,30.07,46.18,SELECT MIN GROUP BY ,2235825,10,30.07,2.836792453,Medium,,
+"SELECT 
+       MAX(data ->> 'data-temperature') AS maxTemperature
+FROM connecsens.json_montoldre_row",1/28/2025 13:45,3.83,11222.85,45:54.8,45:55.4,0.67,1.15,2.74,SELECT MAX ,2235825,1,1.15,1.71641791,Low,,
+"SELECT    
+       MAX(data ->> 'data-node-batteryVoltage') AS maxBatteryVoltage
+FROM connecsens.json_montoldre_row",1/28/2025 13:46,5.47,11199.03,46:56.9,46:57.5,0.54,1.32,2.2,SELECT MAX ,2235825,1,1.32,2.444444444,Medium,,
+"SELECT 
+       MAX(data ->> 'applicationID') AS maxApplicationID
+FROM 
+    connecsens.json_montoldre_row",1/28/2025 13:48,6.07,11266.09,48:19.8,48:20.4,0.58,1.59,2.41,SELECT MAX ,2235825,10,1.59,2.74137931,Medium,,
+"SELECT data ->> 'data-temperature' AS temperature, 
+       MAX(data ->> 'data-temperature') AS maxTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",1/28/2025 13:50,7.5,11744.56,50:00.2,50:07.6,7.44,25.09,31.98,SELECT MAX GROUP BY ,2235825,10,25.09,3.372311828,Medium,,
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       MAX(data ->> 'data-node-batteryVoltage') AS maxBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",1/28/2025 13:51,8.91,11625.11,51:01.0,51:10.4,9.35,37.51,39.82,SELECT MAX GROUP BY ,2235825,10,37.51,4.011764706,Medium,,
+"SELECT data ->> 'applicationID' AS applicationID,    
+       MAX(data ->> 'applicationID') AS maxapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",1/28/2025 13:52,7.33,11594.68,52:13.8,52:18.9,5.12,16.88,21.72,SELECT MAX GROUP BY ,2235825,10,16.88,3.296875,Medium,,
+"SELECT 
+    data ->> 'data-temperature'
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-temperature' AS float) IS NOT NULL",1/28/2025 13:55,9.66,10883.74,55:33.0,55:34.0,1.05,4.57,4.19,SELECT WHERE CAST,2235825,2235825,,,4.57,4.352380952,Medium
+"SELECT 
+    data ->> 'data-node-batteryVoltage'
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-node-batteryVoltage' AS float) IS NOT NULL",1/28/2025 13:53,3.83,10945.81,53:42.6,53:44.4,1.84,3.18,7.38,SELECT WHERE CAST,2235825,2235825,,,3.18,1.72826087,Low
+"SELECT 
+    data ->> 'applicationID'
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'applicationID' AS integer) IS NOT NULL",1/28/2025 13:54,4.59,10931.55,54:37.7,54:39.1,1.38,2.85,5.53,SELECT WHERE CAST,2235825,2235825,,,2.85,2.065217391,Medium
+"SELECT data->> 'data-temperature' AS temperature
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-temperature' AS float) IS NOT NULL
+GROUP BY temperature",1/28/2025 15:55,7.95,10660.7,55:18.4,55:19.5,1.13,4.04,4.41,SELECT WHERE CAST GROUP BY ,2235825,733,,,4.04,3.575221239,Medium
+"SELECT data->> 'data-node-batteryVoltage' AS batteryVoltage
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-node-batteryVoltage' AS float) IS NOT NULL
+GROUP BY batteryVoltage",1/28/2025 15:57,5.87,10597.01,57:06.0,57:07.8,1.88,4.96,7.3,SELECT WHERE CAST GROUP BY ,2235825,64,,,4.96,2.638297872,Medium
+"SELECT data->> 'applicationID' AS applicationID
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'applicationID' AS float) IS NOT NULL
+GROUP BY applicationID",1/28/2025 15:58,5.24,10623.98,58:22.6,58:24.3,1.67,3.94,6.51,SELECT WHERE CAST GROUP BY ,2235825,2,,,3.94,2.359281437,Medium
+"SELECT json_montoldre_row.data, json_file.file_name
+FROM connecsens.json_montoldre_row
+JOIN connecsens.json_file ON json_montoldre_row.file_id = json_file.id",1/28/2025 14:48,6.28,13939.55,48:07.1,48:45.8,38.7,109.37,197.56,SELECT JOIN ,2243299,1000,,,109.37,2.826098191,Medium
+"--Query17.0:Total rows: 2235825 ,Query complete 00:00:38.651
+SELECT json_montoldre_row.data, json_file.file_name
+FROM connecsens.json_montoldre_row
+JOIN connecsens.json_file ON json_montoldre_row.file_id = json_file.id
+LIMIT 1000",4/17/2025 17:37,10.3,13902.59,37:06.8,37:07.2,0.32,1.48,1.63,SELECT JOIN LIMIT,1000,1000,, ,1.48,4.625,Medium
+"SELECT p1.data, json_file.file_name
+FROM json_montoldre_row_part1 p1
+LEFT JOIN json_montoldre_row_part2 p2 ON p1.devEUI = p2.devEUI
+JOIN connecsens.json_file ON p1.file_id = json_file.id
+LIMIT 1000",3/6/2025 15:41,12.61,8903.4,41:44.6,41:49.7,5.1,28.91,16.61,SELECT LEFT JOIN JOIN LIMIT,3453,1000,,,28.91,5.668627451,High
+"SELECT  data ->> 'data-temperature' AS Temperature,
+    ((data ->> 'data-temperature')::float + 5) AS TemperaturePlusFive     
+FROM connecsens.json_montoldre_row",1/28/2025 15:59,7.24,10630.77,59:55.3,59:56.7,1.4,4.55,5.43,SELECT  (+) ,2235825,2235825,,,4.55,3.25,Medium
+"SELECT  data ->> 'data-node-batteryVoltag' AS Temperature,
+    ((data ->> 'data-node-batteryVoltag')::float + 5) AS TemperaturePlusFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:01,5.03,10463.44,01:30.8,01:32.1,1.23,2.78,4.7,SELECT  (+) ,2235825,2235825,,,2.78,2.260162602,Medium
+"SELECT  data ->> 'applicationID' AS Temperature,
+    ((data ->> 'applicationID')::float + 5) AS TemperaturePlusFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:02,4.85,10454.06,02:37.8,02:39.5,1.62,3.54,6.21,SELECT  (+) ,2235825,2235825,,,3.54,2.185185185,Medium
+"SELECT  data ->> 'data-temperature' AS Temperature,
+    ((data ->> 'data-temperature')::float - 5) AS TemperaturePlusFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:05,8.36,10471.7,05:06.2,05:07.5,1.33,5.01,5.11,SELECT (-) ,2235825,2235825,,,5.01,3.766917293,Medium
+"SELECT  data ->> 'data-node-batteryVoltag' AS Temperature,
+    ((data ->> 'data-node-batteryVoltag')::float - 5) AS TemperaturePlusFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:06,4.78,10458.96,06:24.7,06:25.9,1.21,2.59,4.62,SELECT (-) ,2235825,2235825,,,2.59,2.140495868,Medium
+"SELECT  data ->> 'applicationID' AS Temperature,
+    ((data ->> 'applicationID')::float - 5) AS TemperaturePlusFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:08,4.71,10507.31,08:12.3,08:13.9,1.63,3.46,6.28,SELECT (-) ,2235825,2235825,,,3.46,2.122699387,Medium
+"SELECT  data ->> 'data-temperature' AS temperature,
+    ((data ->> 'data-temperature')::float * 5) AS TemperatureMultiplyFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:22,2.87,10335.61,22:21.8,22:23.2,1.41,1.82,5.34,SELECT (*) ,2235825,2235825,,,1.82,1.290780142,Low
+"SELECT  data ->> 'data-node-batteryVoltag' AS Temperature,
+    ((data ->> 'data-node-batteryVoltag')::float * 5) AS batteryVoltagMultiplyFive    
+FROM connecsens.json_montoldre_row",1/28/2025 16:23,4.28,10526.81,23:29.1,23:30.4,1.3,2.5,5.01,SELECT (*) ,2235825,2235825,,,2.5,1.923076923,Low
+"SELECT  data ->> 'applicationID' AS applicationID,
+    ((data ->> 'applicationID')::float * 5) AS applicationIDMultiplyFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:24,6.08,10361.35,24:36.5,24:38.2,1.63,4.44,6.17,SELECT (*) ,2235825,2235825,,,4.44,2.72392638,Medium
+"SELECT  data ->> 'data-temperature' AS temperature,
+    ((data ->> 'data-temperature')::float / 5) AS temperatureDivideFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:25,5.94,10220.09,25:37.0,25:38.3,1.35,3.6,5.03,SELECT (/) ,2235825,2235825,,,3.6,2.666666667,Medium
+"SELECT  data ->> 'data-node-batteryVoltag' AS batteryVoltag,
+    ((data ->> 'data-node-batteryVoltag')::float / 5) AS batteryVoltagDivideFive   
+FROM connecsens.json_montoldre_row",1/28/2025 16:26,5.6,10231.53,26:34.0,26:35.3,1.28,3.24,4.81,SELECT (/) ,2235825,2235825,,,3.24,2.53125,Medium
+"SELECT  data ->> 'applicationID' AS applicationID,
+    ((data ->> 'applicationID')::float / 5) AS applicationIDDiveFive     
+FROM connecsens.json_montoldre_row",1/28/2025 16:27,2.76,10233.06,27:32.0,27:33.7,1.72,2.14,6.46,SELECT (/) ,2235825,2235825,,,2.14,1.244186047,Low

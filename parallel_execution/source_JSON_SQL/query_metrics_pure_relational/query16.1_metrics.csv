@@ -1,0 +1,8 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query16.1: CAST with GROUPBY
+SELECT data_node_batteryVoltage AS batteryVoltage
+FROM 
+    public.relational_json_table_montoldre
+WHERE 
+    CAST( data_node_batteryVoltage AS float) IS NOT NULL
+GROUP BY batteryVoltage",2025-10-23 14:42:04,18.05,12483.52,2025-10-23 14:42:04.491193,2025-10-23 14:42:04.988837,0.50,4.04,2.28,Query

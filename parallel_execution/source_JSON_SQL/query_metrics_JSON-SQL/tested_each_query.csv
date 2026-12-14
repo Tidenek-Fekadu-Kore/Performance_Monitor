@@ -1,0 +1,13 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT data ->> 'data-node-timestampUTC'
+FROM connecsens.json_montoldre_row",45681.60117,3.55,12266.31,45681.60114,45681.60117,2.38,3.8,10.68,Query
+"SELECT data ->> 'data-CNSSRFDataTypeName'
+FROM connecsens.json_montoldre_row",45681.60343,3.73,11847.08,45681.6034,45681.60343,3.3,5.54,14.31,Query
+"SELECT data ->> 'applicationName'
+FROM connecsens.json_montoldre_row",45681.60618,3.59,11623.45,45681.60616,45681.60619,2.5,4.03,10.62,Query
+"SELECT data ->> 'data-CNSSRFConfigMM3Hash32'
+FROM connecsens.json_montoldre_row",45681.60758,2.65,11165.01,45681.60756,45681.60759,2.58,3.08,10.53,Query
+"SELECT data ->> 'devEUI'
+FROM connecsens.json_montoldre_row",45681.60876,3.3,11060.31,45681.60874,45681.60876,1.73,2.57,7.02,Query
+"SELECT data ->> 'servertimestampUTC'
+FROM connecsens.json_montoldre_row",45681.60993,1.93,11090.18,45681.60992,45681.60994,1.82,1.59,7.4,Query

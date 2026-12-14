@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query15: CAST
+SELECT  data_temperature
+FROM 
+    public.relational_json_table_montoldre
+WHERE 
+    CAST( data_temperature AS float) IS NOT NULL",2025-10-23 14:28:52,10.37,13287.52,2025-10-23 14:28:50.762457,2025-10-23 14:28:52.096113,1.33,6.22,6.49,Query

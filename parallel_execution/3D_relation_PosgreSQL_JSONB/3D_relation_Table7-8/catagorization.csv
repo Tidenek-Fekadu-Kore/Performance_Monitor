@@ -1,0 +1,104 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type,Input_Rows,Output_Rows,Total_Energy,Power_Consumption,Energy_Consumption_Group
+"SELECT data ->> 'data-node-timestampUTC'
+FROM connecsens.json_montoldre_row",1/24/2025 16:04,2.24,9789.63,04:44.2,04:45.9,1.7,1.72,6.11,SELECT,2235825,2235825,1.72,1.011764706,Low
+"SELECT data ->> 'data-CNSSRFDataTypeName'
+FROM connecsens.json_montoldre_row",1/24/2025 16:05,3.12,9573.24,05:45.0,05:46.2,1.23,1.73,4.32,SELECT,2235825,2235825,1.73,1.406504065,Low
+"SELECT data ->> 'applicationName'
+FROM connecsens.json_montoldre_row",1/24/2025 16:08,3.2,9936.93,08:15.1,08:16.3,1.2,1.72,4.36,SELECT,2235825,2235825,1.72,1.433333333,Low
+"SELECT data ->> 'data-CNSSRFConfigMM3Hash32'
+FROM connecsens.json_montoldre_row",1/24/2025 16:09,4.97,9912.5,09:39.3,09:40.5,1.22,2.74,4.44,SELECT,2235825,2235825,2.74,2.245901639,Medium
+"SELECT data ->> 'devEUI'
+FROM connecsens.json_montoldre_row",1/24/2025 16:11,3.93,9883.66,11:20.4,11:21.5,1.19,2.11,4.31,SELECT,2235825,2235825,2.11,1.773109244,Low
+"SELECT data ->> 'servertimestampUTC'
+FROM connecsens.json_montoldre_row",1/24/2025 16:12,3.93,10022.02,12:52.0,12:53.2,1.29,2.28,4.73,SELECT,2235825,2235825,2.28,1.76744186,Low
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-node-timestampUTC' IS NOT NULL",1/24/2025 16:20,4.84,11312.77,19:31.7,20:09.8,38.09,83.04,157.82,SELECT * WHERE,2235825,2225771,83.04,2.180099764,Medium
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFDataTypeName' IS NOT NULL",1/24/2025 16:22,4.86,11408.96,21:32.9,22:11.2,38.24,83.57,159.76,SELECT * WHERE,2235825,2225872,83.57,2.18540795,Medium
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'applicationName' IS NOT NULL",1/24/2025 16:27,6.11,11613.68,26:38.9,27:17.2,38.31,105.41,162.93,SELECT * WHERE,2235825,2235825,105.41,2.751500914,Medium
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFConfigMM3Hash32' IS NOT NULL",1/24/2025 16:17,5.48,11273.09,17:05.2,17:44.6,39.38,97.01,162.56,SELECT * WHERE,2235825,2225872,97.01,2.463433215,Medium
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'devEUI' IS NOT NULL",1/24/2025 16:29,5.18,11438.45,28:40.0,29:18.2,38.2,88.97,160,SELECT * WHERE,2235825,2235825,88.97,2.329057592,Medium
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'servertimestampUTC' IS NOT NULL",3/6/2025 13:44,15.9,13191.84,43:42.9,44:24.2,41.34,295.8,199.7,SELECT * WHERE,2235825,2235825,295.8,7.155297533,High
+"--Query1.7
+SELECT data ->> 'data-node-timestampUTC'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-node-timestampUTC' IS NOT NULL",3/6/2025 14:05,15.96,12247.77,05:13.0,05:14.7,1.67,12.02,7.5,SELECT  WHERE ,2235825,2225771,12.02,7.19760479,High
+"--Query1.8
+SELECT data ->> 'data-CNSSRFDataTypeName'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFDataTypeName' IS NOT NULL",3/6/2025 14:07,7.96,12234.06,07:05.3,07:06.8,1.47,5.26,6.58,SELECT  WHERE ,2235825,2235654,5.26,3.578231293,Medium
+"--Query1.9
+SELECT data ->> 'applicationName'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'applicationName' IS NOT NULL",3/6/2025 14:08,8.29,12374.14,08:21.1,08:22.5,1.36,5.08,6.17,SELECT  WHERE ,2235825,2235825,5.08,3.735294118,Medium
+"--Query1.10
+SELECT data ->> 'data-CNSSRFConfigMM3Hash32'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFConfigMM3Hash32' IS NOT NULL",3/6/2025 14:10,8.34,12672.67,10:17.6,10:19.1,1.53,5.75,7.11,SELECT  WHERE ,2235825,2225872,5.75,3.758169935,Medium
+"--Query1.11
+SELECT data ->> 'devEUI'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'devEUI' IS NOT NULL",3/6/2025 14:11,14.8,12673.49,11:31.1,11:32.5,1.41,9.37,6.53,SELECT  WHERE ,2235825,2272722,9.37,6.645390071,High
+"SELECT data ->> 'servertimestampUTC'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'servertimestampUTC' IS NOT NULL",1/28/2025 17:07,2.47,10920.98,07:23.3,07:24.8,1.46,1.63,5.86,SELECT  WHERE ,2235825,2235825,1.63,1.116438356,Low
+"SELECT DISTINCT data ->> 'data-node-timestampUTC' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:37,9.8,9587.84,37:51.7,37:53.3,1.64,7.21,5.74,SELECT DISTINCT ,2235825,119166,7.21,4.396341463,Medium
+"SELECT DISTINCT data ->> 'data-CNSSRFDataTypeName' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:42,3.88,9318.69,42:34.5,42:35.7,1.21,2.11,4.12,SELECT DISTINCT ,2235825,19,2.11,1.743801653,Low
+"SELECT DISTINCT data ->> 'applicationName' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:31,5.72,9677.35,31:19.5,31:20.7,1.18,3.03,4.17,SELECT DISTINCT ,2235825,1,3.03,2.56779661,Medium
+"SELECT DISTINCT data ->> 'data-CNSSRFConfigMM3Hash32' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:34,2.57,9718.82,34:16.2,34:17.5,1.26,1.45,4.48,SELECT DISTINCT ,2235825,50,1.45,1.150793651,Low
+"SELECT DISTINCT data ->> 'devEUI' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:43,5.02,9300.6,43:43.4,43:44.6,1.15,2.6,3.93,SELECT DISTINCT ,2235825,10,2.6,2.260869565,Medium
+"SELECT DISTINCT data ->> 'servertimestampUTC' 
+FROM connecsens.json_montoldre_row",1/24/2025 16:40,5.2,9316.6,40:27.6,40:28.3,0.71,1.67,2.43,SELECT DISTINCT ,2235825,122098,1.67,2.352112676,Medium
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-node-timestampUTC' IS NOT NULL",1/24/2025 16:59,4.85,11049.31,58:44.4,59:57.3,72.92,159.28,295.08,SELECT DISTINCT * WHERE ,2235825,2225771,159.28,2.184311574,Medium
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFDataTypeName' IS NOT NULL",1/24/2025 16:57,4.87,10961.06,55:58.9,57:12.8,73.95,162.21,296.84,SELECT DISTINCT * WHERE ,2235825,2235654,162.21,2.193509128,Medium
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'applicationName' IS NOT NULL",1/24/2025 16:48,4.72,11065.9,47:32.4,48:45.9,73.48,155.93,297.77,SELECT DISTINCT * WHERE ,2235825,2235825,155.93,2.122074034,Medium
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'data-CNSSRFConfigMM3Hash3' IS NOT NULL",1/24/2025 16:55,3.11,9348.21,54:58.0,55:00.5,2.55,3.57,8.74,SELECT DISTINCT * WHERE ,2235825,2225872,3.57,1.4,Low
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'devEUI' IS NOT NULL",1/24/2025 16:51,4.75,11058.32,50:12.9,51:26.0,73.12,156.13,296.11,SELECT DISTINCT * WHERE ,2235825,2235825,156.13,2.135257112,Medium
+"SELECT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'servertimestampUTC' IS NOT NULL",3/6/2025 13:44,15.9,13191.84,43:42.9,44:24.2,41.34,295.8,199.7,SELECT DISTINCT * WHERE ,2235825,2235825,295.8,7.155297533,High
+"SELECT data ->> 'data-node-timestampUTC' AS Timestamp
+FROM connecsens.json_montoldre_row
+GROUP BY Timestamp",1/24/2025 17:00,3.7,9298.89,00:52.2,00:53.8,1.58,2.64,5.39,SELECT  GROUP BY ,2235825,119166,2.64,1.670886076,Low
+"SELECT data ->> 'data-CNSSRFDataTypeName' AS measureName
+FROM connecsens.json_montoldre_row
+GROUP BY measureName",1/27/2025 10:54,4.33,11141,54:46.3,54:48.4,2.03,3.96,8.3,SELECT  GROUP BY ,2235825,19,3.96,1.950738916,Low
+"SELECT data ->> 'applicationName' AS applicationName
+FROM connecsens.json_montoldre_row
+GROUP BY applicationName",1/27/2025 10:57,4.19,10744.71,57:23.4,57:25.0,1.66,3.14,6.55,SELECT  GROUP BY ,2235825,1,3.14,1.891566265,Low
+"SELECT data ->> 'data-CNSSRFConfigMM3Hash32' AS CNSSRFConfigMM3Hash32
+FROM connecsens.json_montoldre_row
+GROUP BY CNSSRFConfigMM3Hash32",1/24/2025 17:01,3.32,9234.52,01:51.3,01:52.6,1.23,1.83,4.14,SELECT  GROUP BY ,2235825,50,1.83,1.487804878,Low
+"-- Query5.5: Retrieve all rows of 'devEUI' from  connecsens.json_montoldre_row
+--pgAdmin ,
+SELECT data ->> 'devEUI' AS DeviceIdentifier
+FROM connecsens.json_montoldre_row
+GROUP BY DeviceIdentifier",5/7/2025 20:45,13.42,13082.14,45:49.1,45:51.8,2.68,16.19,12.85,SELECT  GROUP BY ,2235825,10,16.19,6.041044776,High
+"SELECT data ->> 'servertimestampUTC' AS date
+FROM connecsens.json_montoldre_row
+GROUP BY date",1/24/2025 17:02,3.1,9422.61,02:52.2,02:52.9,0.71,0.99,2.44,SELECT  GROUP BY ,2235825,122098,0.99,1.394366197,Low

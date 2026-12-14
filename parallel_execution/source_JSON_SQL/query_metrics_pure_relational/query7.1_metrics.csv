@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query7.1: Calculate the average data-node-batteryVoltage from the public.relational_json_table_montoldre 
+--pgAdmin ,
+SELECT    
+       AVG(( data_node_batteryvoltage)::float) AS AverageBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",2025-08-12 16:00:50,28.30,11910.82,2025-08-12 16:00:50.157751,2025-08-12 16:00:50.641001,0.48,6.15,2.11,Query

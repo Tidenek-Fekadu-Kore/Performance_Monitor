@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT 
+       MAX(data ->> 'data-temperature') AS maxTemperature
+FROM connecsens.json_montoldre_row",2025-01-28 13:45:55,3.83,11222.85,2025-01-28 13:45:54.753805,2025-01-28 13:45:55.420175,0.67,1.15,2.74,Query

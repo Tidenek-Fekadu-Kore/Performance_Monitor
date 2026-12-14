@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query11.1: Calculate the MIN data-node-batteryVoltage  for each deveui 
+SELECT    
+       MIN( data_node_batteryVoltage) ,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre",2025-08-18 10:09:58,22.85,12097.01,2025-08-18 10:09:58.242437,2025-08-18 10:09:58.602075,0.36,3.70,1.59,Query

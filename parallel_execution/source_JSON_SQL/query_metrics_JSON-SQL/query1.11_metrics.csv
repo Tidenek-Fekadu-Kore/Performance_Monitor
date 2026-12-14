@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query1.11
+SELECT data ->> 'devEUI'
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'devEUI' IS NOT NULL",2025-03-06 14:11:32,14.80,12673.49,2025-03-06 14:11:31.108599,2025-03-06 14:11:32.515514,1.41,9.37,6.53,Query

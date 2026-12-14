@@ -1,0 +1,13 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query17.3 split  json_montoldre_row table in  two based on the applicationID and combine them by their 'devEUI'
+CREATE TEMP TABLE json_montoldre_row_part1 AS
+SELECT data, file_id, data ->> 'devEUI' AS devEUI
+FROM connecsens.json_montoldre_row WHERE file_id % 2 = 0",2025-03-06 15:41:32,11.58,8723.17,2025-03-06 15:41:28.274490,2025-03-06 15:41:32.263568,3.99,20.80,12.74,Query
+"CREATE TEMP TABLE json_montoldre_row_part2 AS
+SELECT data, file_id, data ->> 'devEUI' AS devEUI
+FROM connecsens.json_montoldre_row WHERE file_id % 2 = 1",2025-03-06 15:41:44,13.70,8897.83,2025-03-06 15:41:32.275827,2025-03-06 15:41:44.557285,12.28,75.71,40.02,Query
+"SELECT p1.data, json_file.file_name
+FROM json_montoldre_row_part1 p1
+LEFT JOIN json_montoldre_row_part2 p2 ON p1.devEUI = p2.devEUI
+JOIN connecsens.json_file ON p1.file_id = json_file.id
+LIMIT 1000",2025-03-06 15:41:49,12.61,8903.40,2025-03-06 15:41:44.567193,2025-03-06 15:41:49.662917,5.10,28.91,16.61,Query

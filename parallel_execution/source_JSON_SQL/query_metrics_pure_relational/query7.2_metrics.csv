@@ -1,0 +1,8 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query7.2: Calculate the average applicationID from the public.relational_json_table_montoldre 
+--pgAdmin ,
+SELECT 
+       AVG((applicationid)::float) AS AverageApplicationID,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM 
+    public.relational_json_table_montoldre",2025-08-12 16:05:10,25.97,11606.64,2025-08-12 16:05:09.823466,2025-08-12 16:05:10.327560,0.50,5.89,2.14,Query

@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT DISTINCT *
+FROM connecsens.json_montoldre_row
+WHERE data ->> 'applicationName' IS NOT NULL",2025-01-24 16:48:45,4.72,11065.90,2025-01-24 16:47:32.405570,2025-01-24 16:48:45.883700,73.48,155.93,297.77,Query

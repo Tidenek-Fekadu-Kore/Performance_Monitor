@@ -1,0 +1,41 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type,Input_Rows,Output_Rows,,
+"SELECT 
+    data ->> 'data-temperature'
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-temperature' AS float) IS NOT NULL",1/28/2025 13:55,9.66,10883.74,55:33.0,55:34.0,1.05,4.57,4.19,SELECT  WHERE CAST,2235825,2235825,,
+"SELECT 
+    data ->> 'data-node-batteryVoltage'
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-node-batteryVoltage' AS float) IS NOT NULL",1/28/2025 13:53,3.83,10945.81,53:42.6,53:44.4,1.84,3.18,7.38,SELECT  WHERE CAST,2235825,2235825,,
+"SELECT 
+    data ->> 'applicationID'
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'applicationID' AS integer) IS NOT NULL",1/28/2025 13:54,4.59,10931.55,54:37.7,54:39.1,1.38,2.85,5.53,SELECT  WHERE CAST,2235825,2235825,,
+"SELECT data->> 'data-temperature' AS temperature
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-temperature' AS float) IS NOT NULL
+GROUP BY temperature",1/28/2025 15:55,7.95,10660.7,55:18.4,55:19.5,1.13,4.04,4.41,SELECT WHERE CAST GROUP BY ,2235825,733,,
+"SELECT data->> 'data-node-batteryVoltage' AS batteryVoltage
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'data-node-batteryVoltage' AS float) IS NOT NULL
+GROUP BY batteryVoltage",1/28/2025 15:57,5.87,10597.01,57:06.0,57:07.8,1.88,4.96,7.3,SELECT WHERE CAST GROUP BY,2235825,64,,
+"SELECT data->> 'applicationID' AS applicationID
+FROM 
+    connecsens.json_montoldre_row
+WHERE 
+    CAST(data ->> 'applicationID' AS float) IS NOT NULL
+GROUP BY applicationID",1/28/2025 15:58,5.24,10623.98,58:22.6,58:24.3,1.67,3.94,6.51,SELECT WHERE CAST GROUP BY,2235825,2,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,, 

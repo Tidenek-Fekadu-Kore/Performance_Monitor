@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query15.1: CAST
+SELECT  data_node_batteryVoltage
+FROM 
+    public.relational_json_table_montoldre
+WHERE 
+    CAST (data_node_batteryVoltage AS float) IS NOT NULL",2025-10-23 14:32:39,8.27,12834.38,2025-10-23 14:32:38.692411,2025-10-23 14:32:39.848276,1.16,4.30,5.43,Query

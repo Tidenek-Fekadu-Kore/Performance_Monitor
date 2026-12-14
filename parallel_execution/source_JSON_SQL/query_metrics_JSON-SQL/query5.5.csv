@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query5.5: Retrieve all rows of 'devEUI' from  connecsens.json_montoldre_row
+--pgAdmin ,
+SELECT data ->> 'devEUI' AS DeviceIdentifier
+FROM connecsens.json_montoldre_row
+GROUP BY DeviceIdentifier",2025-05-07 20:45:51,13.42,13082.14,2025-05-07 20:45:49.148324,2025-05-07 20:45:51.830218,2.68,16.19,12.85,Query

@@ -1,0 +1,8 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"--Query16: CAST with GROUPBY
+SELECT data_temperature AS temperature
+FROM 
+    public.relational_json_table_montoldre
+WHERE 
+    CAST( data_temperature AS float) IS NOT NULL
+GROUP BY temperature",2025-10-23 14:37:00,21.75,12350.74,2025-10-23 14:36:59.936819,2025-10-23 14:37:00.382075,0.45,4.36,2.01,Query

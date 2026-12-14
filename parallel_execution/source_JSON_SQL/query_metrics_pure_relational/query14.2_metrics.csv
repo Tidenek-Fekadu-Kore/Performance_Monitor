@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query14.2: Calculate the MAX applicationid 
+SELECT  deveui AS DeviceIdentifier,    
+       MAX(( applicationid)::float) AS maxapplicationid,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-18 10:42:33,16.67,11220.13,2025-08-18 10:42:32.842445,2025-08-18 10:42:33.395382,0.55,4.15,2.27,Query

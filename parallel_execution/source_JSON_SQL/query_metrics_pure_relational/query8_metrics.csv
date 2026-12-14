@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query8: Calculate the average of data-temperature 
+SELECT  deveui AS DeviceIdentifier, 
+       AVG((data_temperature)::float) AS AverageTemperature,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-12 16:11:22,18.75,11747.01,2025-08-12 16:11:22.309632,2025-08-12 16:11:22.774816,0.47,3.92,2.00,Query

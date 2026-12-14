@@ -1,0 +1,6 @@
+query,duration_s,rapl_j,ecc_j,ratio_ecc_over_rapl,n_power_samples
+--Query1.4:Get all 'devEUI' values from ,2.005847,71.39727224338318,22.11,0.3096756963575603,18
+-- Query5: Retrieve all rows where 'data,1.777332,45.44671209810656,17.59,0.3870467012449257,17
+-- Query8.1: Calculate the average 'data,26.065124,250.54490050109018,263.46,1.051548043776104,214
+-- Query2.2: Retrieve all rows where 'da,79.19534,241.26696644799188,761.09,3.154555350883738,614
+"--Query17:JOIN Total rows: 2235825 ,Quer",80.603654,106.61334875783177,719.07,6.744652600992214,613

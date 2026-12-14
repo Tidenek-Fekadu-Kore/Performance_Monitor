@@ -1,0 +1,4 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"SELECT json_montoldre_row.geo_point, json_file.date_insert
+FROM connecsens.json_montoldre_row
+JOIN connecsens.json_file ON json_montoldre_row.file_id = json_file.id",2025-01-28 15:17:05,2.02,11247.43,2025-01-28 15:17:03.285821,2025-01-28 15:17:05.004229,1.72,1.56,7.08,Query

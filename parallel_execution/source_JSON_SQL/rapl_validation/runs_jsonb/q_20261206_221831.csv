@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,total_energy_consumption_memory_plus_cpu,Type
+"-- Query8.1: Calculate the average 'data-node-batteryVoltage' from the connecsens.json_montoldre_row-HWINFO
+SELECT data ->> 'devEUI' AS DeviceIdentifier,    
+       AVG((data ->> 'data-node-batteryVoltage')::float) AS AverageBatteryVoltage,
+       COUNT(data ->> 'devEUI' )AS DeviceIdentifierCOUNT
+FROM connecsens.json_montoldre_row
+GROUP BY DeviceIdentifier",2026-12-06 22:17:44,22.46,12757.01,2026-12-06 22:17:18.605420,2026-12-06 22:17:44.670544,26.07,263.46,121.77,385.23,Query

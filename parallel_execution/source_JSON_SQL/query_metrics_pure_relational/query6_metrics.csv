@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query6: Retrieve all rows of data-node-timestampUTC 
+--pgAdmin ,Total rows: 119166
+SELECT  data_node_timestampUTC AS Timestamp 
+FROM public.relational_json_table_montoldre
+GROUP BY Timestamp",2025-08-12 15:08:46,20.80,11865.31,2025-08-12 15:08:46.463768,2025-08-12 15:08:46.892493,0.43,4.01,1.86,Query

@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query2.4: Retrieve all rows where applicationname is not null
+--pgAdmin ,Total rows: 
+SELECT *
+FROM public.relational_json_table_montoldre
+WHERE  applicationname IS NOT NULL",2025-08-06 11:49:57,24.81,11172.75,2025-08-06 11:49:51.222489,2025-08-06 11:49:57.139761,5.92,66.06,24.21,Query

@@ -1,0 +1,7 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query12.1: Calculate the MIN data-node-batteryVoltage 
+SELECT  deveui AS DeviceIdentifier,    
+       MIN((data_node_batteryVoltage)::float) AS AverageBatteryVoltage,
+       COUNT( deveui )AS DeviceIdentifierCOUNT
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-18 10:21:09,29.70,11771.42,2025-08-18 10:21:08.735487,2025-08-18 10:21:09.260140,0.52,7.01,2.26,Query

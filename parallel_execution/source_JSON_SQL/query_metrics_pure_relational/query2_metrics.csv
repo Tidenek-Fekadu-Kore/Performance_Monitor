@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query2:  with SELECT * public.relational_json_table_montoldre
+--pgAdmin ,Total rows: 
+SELECT *
+FROM public.relational_json_table_montoldre",2025-08-06 11:40:11,24.74,15185.55,2025-08-06 11:40:05.686405,2025-08-06 11:40:11.824838,6.14,68.35,34.14,Query

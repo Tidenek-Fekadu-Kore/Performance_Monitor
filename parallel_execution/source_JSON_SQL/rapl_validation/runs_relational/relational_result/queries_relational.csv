@@ -1,0 +1,5 @@
+query,start,end,ecc_j
+-- Query2.2: Retrieve all rows where dat,2026-12-06 23:45:29.330207,2026-12-06 23:45:58.066613,288.78
+-- Query11: Calculate the MIN of data-te,2026-12-06 23:48:42.477193,2026-12-06 23:48:43.484375,12.24
+-- Query18.1:Addition-HWINFO SELECT data,2026-12-06 23:49:50.436997,2026-12-06 23:49:51.910007,17.07
+-- Query4.1: Retrieve all rows where app,2026-12-06 23:52:21.115673,2026-12-06 23:54:13.062101,1139.3

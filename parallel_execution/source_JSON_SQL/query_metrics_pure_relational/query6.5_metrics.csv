@@ -1,0 +1,6 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query6.5: Retrieve all distinct rows of devEUI 
+--pgAdmin ,Total rows: 10
+SELECT  deveui AS DeviceIdentifier
+FROM public.relational_json_table_montoldre
+GROUP BY DeviceIdentifier",2025-08-12 15:25:37,26.90,11587.90,2025-08-12 15:25:37.300381,2025-08-12 15:25:37.706120,0.41,4.91,1.72,Query

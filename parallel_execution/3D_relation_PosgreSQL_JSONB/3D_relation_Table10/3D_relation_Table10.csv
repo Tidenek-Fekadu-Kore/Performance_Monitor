@@ -1,0 +1,45 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type,Input_Rows,Output_Rows,,
+"SELECT 
+       MIN(data ->> 'data-temperature') 
+FROM connecsens.json_montoldre_row",1/28/2025 13:37,2.7,11483.25,37:36.0,37:37.3,1.24,1.51,5.22,SELECT MIN ,2235825,1,,
+"SELECT    
+       MIN(data ->> 'data-node-batteryVoltage') 
+FROM connecsens.json_montoldre_row",1/28/2025 13:38,5.93,11481.4,38:22.6,38:23.1,0.55,1.47,2.31,SELECT MIN ,2235825,1,,
+"SELECT 
+       MIN(data ->> 'applicationID') 
+FROM 
+    connecsens.json_montoldre_row",1/28/2025 13:39,5.7,11404.36,39:23.9,39:24.4,0.48,1.24,2.02,SELECT MIN ,2235825,1,,
+"SELECT data ->> 'data-temperature' AS temperature, 
+       MIN(data ->> 'data-temperature') AS minTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",1/28/2025 13:40,8.5,11900.56,40:47.2,40:54.9,7.69,29.41,33.5,SELECT MIN GROUP BY ,2235825,10,,
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       MIN(data ->> 'data-node-batteryVoltage') AS minBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",1/28/2025 13:42,8.03,11863.76,42:27.4,42:35.2,7.79,28.15,33.86,SELECT MIN GROUP BY ,2235825,10,,
+"SELECT data ->> 'applicationID' AS applicationID,    
+       MIN(data ->> 'applicationID') AS minapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",1/28/2025 13:44,6.3,11895.37,44:10.5,44:21.1,10.6,30.07,46.18,SELECT MIN  GROUP BY ,2235825,10,,
+"SELECT 
+       MAX(data ->> 'data-temperature') AS maxTemperature
+FROM connecsens.json_montoldre_row",1/28/2025 13:45,3.83,11222.85,45:54.8,45:55.4,0.67,1.15,2.74,SELECT MAX ,2235825,1,,
+"SELECT    
+       MAX(data ->> 'data-node-batteryVoltage') AS maxBatteryVoltage
+FROM connecsens.json_montoldre_row",1/28/2025 13:46,5.47,11199.03,46:56.9,46:57.5,0.54,1.32,2.2,SELECT MAX ,2235825,1,,
+"SELECT 
+       MAX(data ->> 'applicationID') AS maxApplicationID
+FROM 
+    connecsens.json_montoldre_row",1/28/2025 13:48,6.07,11266.09,48:19.8,48:20.4,0.58,1.59,2.41,SELECT MAX ,2235825,10,,
+"SELECT data ->> 'data-temperature' AS temperature, 
+       MAX(data ->> 'data-temperature') AS maxTemperature
+FROM connecsens.json_montoldre_row
+GROUP BY temperature",1/28/2025 13:50,7.5,11744.56,50:00.2,50:07.6,7.44,25.09,31.98,SELECT MAX GROUP BY ,2235825,10,,
+"SELECT data ->> 'data-node-batteryVoltage' AS batteryVoltage,    
+       MAX(data ->> 'data-node-batteryVoltage') AS maxBatteryVoltage
+FROM connecsens.json_montoldre_row
+GROUP BY batteryVoltage",1/28/2025 13:51,8.91,11625.11,51:01.0,51:10.4,9.35,37.51,39.82,SELECT MAX GROUP BY ,2235825,10,, 
+"SELECT data ->> 'applicationID' AS applicationID,    
+       MAX(data ->> 'applicationID') AS maxapplicationID
+FROM connecsens.json_montoldre_row
+GROUP BY applicationID",1/28/2025 13:52,7.33,11594.68,52:13.8,52:18.9,5.12,16.88,21.72,SELECT MAX GROUP BY ,2235825,10,,

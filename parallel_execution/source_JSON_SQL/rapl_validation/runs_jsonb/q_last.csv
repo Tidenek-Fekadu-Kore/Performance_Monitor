@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,total_energy_consumption_memory_plus_cpu,Type
+"--Query17:JOIN Total rows: 2235825 ,Query complete 00:00:38.651-HWINFO
+SELECT json_montoldre_row.data, json_file.file_name
+FROM connecsens.json_montoldre_row
+JOIN connecsens.json_file ON json_montoldre_row.file_id = json_file.id",2026-12-06 22:23:20,19.82,13236.91,2026-12-06 22:21:59.681273,2026-12-06 22:23:20.284927,80.60,719.07,390.73,1109.80,Query

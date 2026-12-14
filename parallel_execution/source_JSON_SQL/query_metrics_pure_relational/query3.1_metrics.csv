@@ -1,0 +1,5 @@
+Query,Timestamp,CPU_Usage,Memory_Usage,Query_Start_Time,Query_End_Time,Execution_Time,Energy_Consumed_CPU,Energy_Consumed_Memory,Type
+"-- Query3.1: Get distinct data_cnssrfconfigmm3hash32
+--pgAdmin ,Total rows: 
+SELECT DISTINCT data_cnssrfconfigmm3hash32
+FROM public.relational_json_table_montoldre",2025-08-06 12:01:27,25.25,9876.23,2025-08-06 12:01:27.363681,2025-08-06 12:01:27.695976,0.33,3.78,1.20,Query
