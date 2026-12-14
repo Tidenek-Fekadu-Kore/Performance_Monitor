@@ -59,7 +59,7 @@ pip install -r requirements.txt
 ## Setup
 
 1. **Data.** The experiments use a 2.5 GB subset of the CEBA platform (Environmental Cloud for the Benefit of Auvergne): `connecsens.json_montoldre_row` (2,235,825 rows) and `connecsens.json_file` (7,474 rows). 
-The dataset used in this research was obtained from the CEBA platform (https://ceba.uca.fr/login). The original dataset is not included in this repository. Access to the dataset may be requested directly through CEBA and is subject to approval by the relevant data owners.
+The dataset used in this research was obtained from the CEBA platform (https://ceba.uca.fr). The original dataset is not included in this repository. Access to the dataset may be requested directly through CEBA and is subject to approval by the relevant data owners.
 
 2. **Three configurations from the same source data.**
    - PostgreSQL JSONB: two tables, relational columns plus a JSONB payload column
